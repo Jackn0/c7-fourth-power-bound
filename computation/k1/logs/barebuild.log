@@ -1,0 +1,55 @@
+2026-12-24 10:22:00 1798078920
+dfe1af39359f8c6967ee22760e11f1712ea555bc076764ce1852c016e5bc2587  front.h
+059cfb393d75812e34a2e8aeb03532cacefcdc5fb002d8f793be9bc30816d243  init.h
+726dc8787f0739055cdcef8f1d1b3e235ee5c3c5e05e3033bd51f52ff4566f22  k1basis.h
+d0c5b431a417c6e8a11f96485fe3b66b200aa3ecaddd5010a32a9d10ac0d225b  k1face.h
+f660227d9cb0fc496fed200c7623c0e43308fc4a52d65017ee770fc16ba69144  k1index.h
+0e21fab8bbf3320e0839384b396fe73b7ef5e32ce9444e37b1c202f371911607  k1tri.h
+ff0848b0257da64ac07c3329d3f71166ff9906fd188ae7fe8ade1243a21dd5c7  packet.h
+28b306da5a6037dd868b0938ace2ed3d09d6b6d1654a06fcbc85d415575ed7c9  reader.h
+0e6cef67d7868298477fa98f63a757cefe5a478f7bb55247f2a781795e1da701  records.h
+662caff8961cddfb7bc2f8e9c5e7c29316e584752fcc8d7036903ac92594e5cd  test.h
+74ecadf8f02c91a22547fcf525e31c0a1951faa5fc79f25cc0f482a1b9b338a8  driver2.cpp
+e0046440cc662f65d716cefa97e68be98dfa8a80926e928186719ed86c44e8e7  flatpair3.cpp
+32250827ef6c7e9b8844d9acc987a4bd4755728c08fe8f0c6e5ad4a21f2fdb34  device2.cu
+7d9d565169cbba2b50b0769df33c5f89c7ccf90cbf0b813392614ebeb482cb72  btest.cuh
+e1df51513423a4403c266b2ee3286f735ce7a1707228ec6472601c9ffb6f3e57  support.cuh
+ptxas info    : 406 bytes gmem
+ptxas info    : Compiling entry function '_ZN3gpu6outputENS_9WorkspaceEj' for 'sm_90'
+ptxas info    : Function properties for _ZN3gpu6outputENS_9WorkspaceEj
+    384 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 60 registers, used 0 barriers, 384 bytes cumulative stack size
+ptxas info    : Compile time = 208.985 ms
+ptxas info    : Function properties for _ZN3gpu11makeMatchesERKNS_9WorkspaceERKNS_4PairEPNS_5MatchEjjjjj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Function properties for _ZN3gpu4moreERKNS_9WorkspaceERKNS_6FourthERKNS_5ThirdERKNS_4PairERKNS_6SourceE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Function properties for _ZN3gpu6mutualERKNS_9WorkspaceERKNS_4PairERKNS_5ThirdERKNS_6FourthE
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Function properties for _ZN3gpu8possibleERKNS_9WorkspaceEPNS_5MatchEiS4_i
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Compiling entry function '_ZN3gpu6verifyENS_9WorkspaceEj' for 'sm_90'
+ptxas info    : Function properties for _ZN3gpu6verifyENS_9WorkspaceEj
+    24 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 48 registers, used 0 barriers, 24 bytes cumulative stack size
+ptxas info    : Compile time = 24.634 ms
+ptxas info    : Compiling entry function '_ZN3gpu4scanENS_9WorkspaceEj' for 'sm_90'
+ptxas info    : Function properties for _ZN3gpu4scanENS_9WorkspaceEj
+    0 bytes stack frame, 0 bytes spill stores, 0 bytes spill loads
+ptxas info    : Used 40 registers, used 0 barriers
+ptxas info    : Compile time = 11.154 ms
+In file included from k1face.h:3,
+                 from k1basis.h:2,
+                 from k1index.h:2,
+                 from k1tri.h:2,
+                 from init.h:2,
+                 from test.h:2,
+                 from records.h:2,
+                 from front.h:2,
+                 from driver2.cpp:1:
+flatpair3.cpp: In function ‘int firstpilot(int, char**)’:
+flatpair3.cpp:186:1: warning: control reaches end of non-void function [-Wreturn-type]
+  186 | }
+      | ^
+2026-12-24 10:22:07 1798078927
+exit=0

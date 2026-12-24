@@ -1,0 +1,3 @@
+independent 33 census 1016 groups 364 positions 21336 images 138670
+Twinned rows by size [(7, 122), (8, 20293), (9, 1188717), (10, 23730987)] total 24940119 after first gate 23058997 remaining 0 visits 138652559292
+PASS. This checks input, coverage accounting and residual addresses, not search decisions.

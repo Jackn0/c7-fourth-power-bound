@@ -1,0 +1,62 @@
+Thu Dec 24 10:46:40 CST 2026
+1498cfdaeecfeeb8fcf83d35e49e6085c7368df9ec98a0646b4c7fe57162c8e6  gauge6.cpp
+9f13c280372d5db67e06082465ad98c5e3a25519b35511f323d1880ae84a2a7e  chain6.cpp
+93687ee1ab6a0ceb1936727548e311e5cca6e906aa72f06eaf90712dc5e24559  priority.cpp
+61057d65acb3bbf28f455a9aa1b1706f889f365418b1cab7a3bc7862077a9e21  triad.cpp
+187219e44571b5a4b9319aaf36ae9f64789e04f5adf4ae957feefe7871de2cca  LatePart.db
+In file included from k1face.h:3,
+                 from k1basis.h:2,
+                 from k1index.h:2,
+                 from k0base.h:2,
+                 from k0tri.h:2,
+                 from lowtable.h:2,
+                 from screen.h:2,
+                 from final.h:2,
+                 from triad.cpp:3:
+flatpair3.cpp: In function 'int firstpilot(int, char**)':
+flatpair3.cpp:186:1: warning: control reaches end of non-void function [-Wreturn-type]
+  186 | }
+      | ^
+highest 138670 count 1016 types 364 cpu 0.067191
+mask input 1785441 total 1785441 representatives 64327 multiple 14259
+pairs 7 122
+pairs 8 20293
+pairs 9 1188717
+pairs 10 23730987
+keys 2926977 count 826469040 peak 1317390 sec 7.33667
+done 1016 entries 149352 s 7.6162
+extra keys 24105 raw 149352 oriented 150542 moved 272545485
+cache keys 2926977 packed 288774028 peak 3200 probes 4773576 cpu 637.751
+shard LatePart.db cases 23581 tall 2036808 opp 10292717703 secondary 347994188717 survive 214 store 27067 left 114 prep 40255508586 peak 1984 sec 15885.8
+total cases 23581 tall 2036808 opp 10292717703 secondary 347994188717 survive 214 store 27067 left 114 prep 40255508586 peak 1984 sec 15885.8
+
+real	22m32.101s
+user	264m23.023s
+sys	0m24.615s
+ 216 LastOut0.db
+ 336 LastOut1.db
+ 624 LastOut10.db
+ 600 LastOut11.db
+ 288 LastOut2.db
+ 504 LastOut3.db
+ 240 LastOut4.db
+ 384 LastOut5.db
+ 384 LastOut6.db
+ 672 LastOut7.db
+ 432 LastOut8.db
+ 456 LastOut9.db
+5136 total
+33341020a6e21a2e06361aa53e6571e5961b282898ab342e42754af918fefd4f  LastOut0.db
+66ae88a1231b677b07c25f0a4517b1b4f49f866c9a198bd9a0b6004d0a7d0a7e  LastOut1.db
+0919fe841d55d85377d00f0b52d88d577ccccb47962e0c055e6cf02869272090  LastOut10.db
+c55328a836e5fc0111a5135bc6b74d6fc87dc07899910844519f4367ca47f630  LastOut11.db
+65fae82342bd5bcf23c18ba29d8c22750814b77d8710777a86db888c0fc87e8b  LastOut2.db
+425b2c1402db807a267ca6b5db7bd7293e2ea1dce13df24dd00a530adea1b468  LastOut3.db
+041d29e4126220b2e8d7b486c8d52018fd56e52887307652e4431e74bb7e2e84  LastOut4.db
+6ec76429e564e26528ce8a5723970defb16343e4a63203c413cb20170410112b  LastOut5.db
+0e228710c8e799aedb40637760cf493f7052b1056d0cda2b011c480090b294db  LastOut6.db
+2068ff26f6fb068b5f2b275becdf9b22ece2ad24a8ec7830293eba402c850f73  LastOut7.db
+eff6201d00845f0e5393e0aaa375be918e2886d0ef084c713cb2d0a2be43d360  LastOut8.db
+5890bdbbd0341f1bed94943824cc610ec5ac838004af759f36fd08fc24a0b045  LastOut9.db
+Thu Dec 24 11:09:18 CST 2026
+exit=0

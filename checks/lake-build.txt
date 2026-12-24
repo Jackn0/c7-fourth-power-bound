@@ -1,0 +1,158 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+0f7905faaadefb6786ddaf8c1223154e08545546cbb155fb7d30b4f1dd9ca85e  lean/C7Bound.lean
+0464fe44c0d2f4e3220242bac7d280294556059ab58cf673fcff53488b072244  lean/Crossing.lean
+f4fb2c093d191a39cd855c0eef1715f3f5fdcd295f40ff42ac8892f393e18e93  lean/Frames.lean
+fc1b0a88953b901afd43ae4f90612a55e12c28dda66e356c12130483cf4e3304  lean/FromRoundTwo.lean
+4b092eb5678cc03f8338d6494177cd2433f53b59aa6d62a24f37ae3e18f735d1  lean/Joined.lean
+64f2d3ff2f543ce90a18f81685e2abc3aaf97188083f44ee325107b9182367ce  lean/Lift.lean
+632497377fb1c9a695051a6e968106e559323ceba4af6481e05797d84072317b  lean/Packing.lean
+3143b74acac4b81aff5d357d5f0edf80c4f9e6d9f03a25abe9f8b5da0bb0abcd  lean/RankCuts.lean
+df29c6e811d81836976ca16c6dc6a988b9813a719289a65c7faa788c8043b4a2  lean/Sample.lean
+4c9c3c25905017497430e2299c07ea6a06d4d2dcefb482827454a5e86ddec5fe  lean/Seal.lean
+09ba71179e90a22313a25414272160152cb521c5a64cdbdf49b1b0bb6075d7e3  lean/Slices.lean
+5f7ef14cd9710e00b879d8ad84bbf3b02d7c77cf89136340372fc1bb0dc94160  lean/Terminal.lean
+33958a3a9d5faebb9a734b1ff6286d8d48c4c01fe60e821c47fb49e2598c827c  lean/ThreePairs.lean
+fff896316e2937b8fc0435bd3915ac030c878c42ddcd6ea8040a56e9f2a37cdf  lean/Weighted.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+157e3d78441cfc351ad04bb8cdd6b0dd80d72830ee63f384eeb0e427d82dd73b  lakefile.toml
+cf63e0af96298131fafae1e0d66763fc11c268594394b74512873bd411315152  lake-manifest.json
+ℹ [18250/18278] Built Packing (2.5s)
+info: lean/Packing.lean:99:0: 'Packing111.closes' does not depend on any axioms
+info: lean/Packing.lean:100:0: 'Packing111.forbidTogether' does not depend on any axioms
+info: lean/Packing.lean:101:0: 'Packing111.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Packing.lean:102:0: 'Packing111.boundList' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Packing.lean:103:0: 'Packing111.mustHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Packing.lean:104:0: 'Packing111.takeHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Packing.lean:105:0: 'Packing111.capTwoEnds' depends on axioms: [propext, Quot.sound]
+info: lean/Packing.lean:106:0: 'Packing111.needOne' depends on axioms: [propext, Quot.sound]
+info: lean/Packing.lean:107:0: 'Packing111.failClosed' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18251/18278] Built Terminal (4.5s)
+info: lean/Terminal.lean:607:0: 'Terminal111.sound' depends on axioms: [propext, Quot.sound]
+info: lean/Terminal.lean:608:0: 'Terminal111.listed' depends on axioms: [propext, Quot.sound]
+info: lean/Terminal.lean:609:0: 'Terminal111.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Terminal.lean:610:0: 'Terminal111.checked' depends on axioms: [propext]
+info: lean/Terminal.lean:611:0: 'Terminal111.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Terminal.lean:612:0: 'Terminal111.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Terminal.lean:613:0: 'Terminal111.wordBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18252/18278] Built RankCuts (2.2s)
+info: lean/RankCuts.lean:110:0: 'Rank111.few' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/RankCuts.lean:111:0: 'Rank111.earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/RankCuts.lean:112:0: 'Rank111.knownLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/RankCuts.lean:113:0: 'Rank111.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/RankCuts.lean:114:0: 'Rank111.choose3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/RankCuts.lean:115:0: 'Rank111.unionLow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/RankCuts.lean:116:0: 'Rank111.stock' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18253/18278] Built ThreePairs (2.5s)
+info: lean/ThreePairs.lean:216:0: 'ThreePairs.translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:217:0: 'ThreePairs.disjointThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:218:0: 'ThreePairs.unionClean' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:219:0: 'ThreePairs.bandCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:220:0: 'ThreePairs.flatten' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:221:0: 'ThreePairs.totalSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:222:0: 'ThreePairs.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:223:0: 'ThreePairs.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:224:0: 'ThreePairs.subdisc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:225:0: 'ThreePairs.sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:226:0: 'ThreePairs.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:227:0: 'ThreePairs.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/ThreePairs.lean:228:0: 'ThreePairs.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18254/18278] Built FromRoundTwo (2.4s)
+info: lean/FromRoundTwo.lean:104:0: 'Puncture.sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FromRoundTwo.lean:105:0: 'Puncture.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FromRoundTwo.lean:106:0: 'Puncture.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FromRoundTwo.lean:107:0: 'Puncture.projected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FromRoundTwo.lean:108:0: 'Puncture.twice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FromRoundTwo.lean:109:0: 'Puncture.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FromRoundTwo.lean:110:0: 'Puncture.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FromRoundTwo.lean:111:0: 'Puncture.fourthAndFifth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/FromRoundTwo.lean:112:0: 'Puncture.task' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18260/18278] Built Sample (16s)
+info: lean/Sample.lean:98:0: 'Sample111.abstractPasses' depends on axioms: [propext]
+info: lean/Sample.lean:99:0: 'Sample111.permittedCount' depends on axioms: [propext]
+info: lean/Sample.lean:100:0: 'Sample111.conflictCount' depends on axioms: [propext]
+ℹ [18262/18278] Built Crossing (2.4s)
+info: lean/Crossing.lean:144:0: 'Crossing111.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Crossing.lean:145:0: 'Crossing111.readout' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Crossing.lean:146:0: 'Crossing111.erase_commutes' depends on axioms: [propext, Quot.sound]
+info: lean/Crossing.lean:147:0: 'Crossing111.same_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Crossing.lean:148:0: 'Crossing111.mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Crossing.lean:149:0: 'Crossing111.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Crossing.lean:150:0: 'Crossing111.preserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Crossing.lean:151:0: 'Crossing111.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Crossing.lean:152:0: 'Crossing111.insufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18264/18278] Built Slices (2.6s)
+info: lean/Slices.lean:175:0: 'Slice111.symmetric' does not depend on any axioms
+info: lean/Slices.lean:176:0: 'Slice111.reflexive' does not depend on any axioms
+info: lean/Slices.lean:177:0: 'Slice111.nearSucc' depends on axioms: [propext]
+info: lean/Slices.lean:178:0: 'Slice111.unfoldBands' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:179:0: 'Slice111.layerLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:180:0: 'Slice111.countLayer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:181:0: 'Slice111.packLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:182:0: 'Slice111.unpack' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:183:0: 'Slice111.reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:184:0: 'Slice111.twoBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:185:0: 'Slice111.threeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:186:0: 'Slice111.fourBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Slices.lean:187:0: 'Slice111.anyDirection' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18266/18278] Built Joined (2.3s)
+info: lean/Joined.lean:77:0: 'Join111.noSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Joined.lean:78:0: 'Join111.noTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Joined.lean:79:0: 'Join111.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Joined.lean:80:0: 'Join111.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18268/18278] Built Weighted (2.4s)
+info: lean/Weighted.lean:143:0: 'Weighted111.excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Weighted.lean:144:0: 'Weighted111.realized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Weighted.lean:145:0: 'Weighted111.plainFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Weighted.lean:146:0: 'Weighted111.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Weighted.lean:147:0: 'Weighted111.keep' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Weighted.lean:148:0: 'Weighted111.allSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Weighted.lean:149:0: 'Weighted111.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18270/18278] Built Frames (2.4s)
+info: lean/Frames.lean:114:0: 'Frames111.fiveSubset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Frames.lean:115:0: 'Frames111.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Frames.lean:116:0: 'Frames111.spare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Frames.lean:117:0: 'Frames111.supportedSpare' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Frames.lean:118:0: 'Frames111.otherFull' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Frames.lean:119:0: 'Frames111.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Frames.lean:120:0: 'Frames111.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Frames.lean:121:0: 'Frames111.asWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18272/18278] Built Lift (2.3s)
+info: lean/Lift.lean:106:0: 'Lift111.subsetPlaces' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Lift.lean:107:0: 'Lift111.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Lift.lean:108:0: 'Lift111.pointValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Lift.lean:109:0: 'Lift111.remainingUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Lift.lean:110:0: 'Lift111.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Lift.lean:111:0: 'Lift111.rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Lift.lean:112:0: 'Lift111.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Lift.lean:113:0: 'Lift111.asWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18274/18278] Built Seal (2.3s)
+info: lean/Seal.lean:60:0: 'Seal111.placed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Seal.lean:61:0: 'Seal111.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Seal.lean:62:0: 'Seal111.chartBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Seal.lean:63:0: 'Seal111.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Seal.lean:64:0: 'Seal111.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: lean/Seal.lean:65:0: 'Seal111.asWords' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [18276/18278] Built C7Bound (2.2s)
+info: lean/C7Bound.lean:13:0: Seal111.asWords (p : Seal111.Inventory) (S : Finset (Fin 4 → Fin 7)) :
+  (∀ x ∈ S, ∀ y ∈ S, x ≠ y → ∃ i, ¬(x i = y i ∨ (↑(x i) + 1) % 7 = ↑(y i) ∨ (↑(y i) + 1) % 7 = ↑(x i))) → S.card ≤ 110
+info: lean/C7Bound.lean:14:0: Seal111.bound (p : Seal111.Inventory) : Puncture.Bound 4 110 ∧ Puncture.Bound 5 385
+info: lean/C7Bound.lean:15:0: Seal111.chartBound (p : Seal111.Inventory) {A : Weighted111.Family} (a : Weighted111.FamilyOK A) :
+  Finset.card (Lift111.places A) ≤ 109
+info: lean/C7Bound.lean:16:0: Terminal111.checked : Terminal111.rows.length = 26 ∧ Terminal111.rows.all Terminal111.Row.verify = true
+info: lean/C7Bound.lean:17:0: structure Seal111.Inventory : Prop
+number of parameters: 0
+fields:
+  Seal111.Inventory.noSmallTile : ¬ThreePairs.tiling Slice111.conflict 10 4
+  Seal111.Inventory.zero : Frames111.forbidPattern 0
+  Seal111.Inventory.single : Frames111.forbidPattern 1
+  Seal111.Inventory.pair : Frames111.forbidPattern 2
+  Seal111.Inventory.multiCover : ∀ (A : Weighted111.Family),
+      Weighted111.FamilyOK A → 3 ≤ (Frames111.fullAxes A).card → Seal111.fits A
+constructor:
+  Seal111.Inventory.mk (noSmallTile : ¬ThreePairs.tiling Slice111.conflict 10 4) (zero : Frames111.forbidPattern 0)
+    (single : Frames111.forbidPattern 1) (pair : Frames111.forbidPattern 2)
+    (multiCover :
+      ∀ (A : Weighted111.Family), Weighted111.FamilyOK A → 3 ≤ (Frames111.fullAxes A).card → Seal111.fits A) :
+    Seal111.Inventory
+Build completed successfully (18278 jobs).

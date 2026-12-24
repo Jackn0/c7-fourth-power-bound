@@ -1,0 +1,425 @@
+Thu Dec 24 10:17:05 CST 2026
+1498cfdaeecfeeb8fcf83d35e49e6085c7368df9ec98a0646b4c7fe57162c8e6  gauge6.cpp
+9f13c280372d5db67e06082465ad98c5e3a25519b35511f323d1880ae84a2a7e  chain6.cpp
+637ab674756045edc36c97a0c78466bd2cf24bae62d4e4c49a741cb1f78340af  twin.cpp
+In file included from twin.cpp:5:
+chain6.cpp: In function 'int obsolete_six(int, char**)':
+chain6.cpp:158:1: warning: no return statement in function returning non-void [-Wreturn-type]
+  158 | }
+      | ^
+In file included from k1face.h:3,
+                 from k1basis.h:2,
+                 from k1index.h:2,
+                 from k0base.h:2,
+                 from k0tri.h:2,
+                 from lowtable.h:2,
+                 from screen.h:2,
+                 from final.h:2,
+                 from twin.cpp:3:
+flatpair3.cpp: In function 'int firstpilot(int, char**)':
+flatpair3.cpp:186:1: warning: control reaches end of non-void function [-Wreturn-type]
+  186 | }
+      | ^
+highest 138670 count 1016 types 364 cpu 0.061286
+mask input 1785441 total 1785441 representatives 64327 multiple 14259
+pairs 7 122
+pairs 8 20293
+pairs 9 1188717
+pairs 10 23730987
+keys 2926977 count 826469040 peak 1317390 sec 6.689
+cache keys 2926977 packed 288774028 peak 3200 probes 4773429 cpu 631.517
+twin 0 board 4540058566952 n 4570 s 1 seen 10444735 with 9385960 left 0 raw 6222908134306 visits 53837847495 sec 1331.34
+twin 1 board 44025839698 n 46 s 1 seen 1081 with 1072 left 0 raw 784040525 visits 24399887 sec 1331.59
+twin 2 board 39862829098 n 105 s 1 seen 5565 with 5005 left 0 raw 3587963426 visits 64705135 sec 1332.2
+twin 3 board 4535763599656 n 148 s 4 seen 44104 with 38089 left 0 raw 44077681862 visits 191336956 sec 1335.2
+twin 4 board 4556965150888 n 5040 s 1 seen 12703320 with 12037604 left 0 raw 6594659215766 visits 61123868522 sec 2232.14
+twin 5 board 176099164456 n 15 s 1 seen 120 with 111 left 0 raw 69796337 visits 11672509 sec 2232.33
+twin 6 board 39729119314 n 654 s 1 seen 214185 with 204178 left 0 raw 82523684917 visits 936044188 sec 2244.45
+twin 7 board 4556965675304 n 763 s 2 seen 582932 with 555767 left 0 raw 409193021021 visits 14458217126 sec 2354.37
+twin 8 board 176098509136 n 221 s 1 seen 24531 with 24231 left 0 raw 15780808164 visits 1040542595 sec 2360.53
+twin 9 board 176104670274 n 153 s 1 seen 11781 with 11012 left 0 raw 7974634018 visits 42526309 sec 2361.33
+twin 10 board 39729659941 n 100 s 1 seen 5050 with 4773 left 0 raw 2315288319 visits 48525306 sec 2361.84
+twin 11 board 176098508882 n 316 s 2 seen 100172 with 98730 left 0 raw 54699269978 visits 2906741064 sec 2378.77
+twin 12 board 4539918975140 n 79 s 1 seen 3160 with 2949 left 0 raw 2589839820 visits 35651148 sec 2379.26
+twin 13 board 176102589506 n 115 s 1 seen 6670 with 6149 left 0 raw 4074884589 visits 62511315 sec 2379.97
+twin 14 board 171820187984 n 3 s 1 seen 6 with 5 left 0 raw 7846764 visits 2893 sec 2380.09
+twin 15 board 39731200082 n 213 s 1 seen 22791 with 21275 left 0 raw 12157364180 visits 265485627 sec 2382.36
+twin 16 board 39731200074 n 15 s 1 seen 120 with 114 left 0 raw 50097284 visits 1677201 sec 2382.54
+twin 17 board 39731200042 n 96 s 1 seen 4656 with 4258 left 0 raw 2777741545 visits 69870828 sec 2383.16
+twin 18 board 4535796892960 n 213 s 1 seen 22791 with 19627 left 0 raw 25861955940 visits 159738312 sec 2385.06
+twin 19 board 39862829097 n 14 s 1 seen 105 with 85 left 0 raw 59467512 visits 418389 sec 2385.12
+twin 20 board 44025839700 n 257 s 1 seen 33153 with 31248 left 0 raw 16941376002 visits 653112551 sec 2389.18
+twin 21 board 39862829093 n 40 s 1 seen 820 with 771 left 0 raw 395859421 visits 5625632 sec 2389.35
+twin 22 board 176232206345 n 48 s 1 seen 1176 with 1080 left 0 raw 1180971025 visits 20187882 sec 2389.62
+twin 23 board 176232210450 n 19 s 1 seen 190 with 163 left 0 raw 95617286 visits 21757 sec 2389.72
+twin 24 board 44025839784 n 116 s 1 seen 6786 with 6133 left 0 raw 1763748501 visits 9486574 sec 2390.03
+twin 25 board 44025847828 n 202 s 1 seen 20503 with 19451 left 0 raw 7635544023 visits 108480671 sec 2391.44
+twin 26 board 44025839658 n 277 s 1 seen 38503 with 33993 left 0 raw 17004361331 visits 121036786 sec 2393.18
+twin 27 board 39862992970 n 72 s 1 seen 2628 with 2439 left 0 raw 1309392776 visits 5625167 sec 2393.46
+twin 28 board 176102588490 n 281 s 1 seen 39621 with 32934 left 0 raw 15251357575 visits 79771388 sec 2394.73
+twin 29 board 176096411984 n 47 s 1 seen 1128 with 962 left 0 raw 804269668 visits 51736408 sec 2395.21
+twin 30 board 39729135698 n 222 s 1 seen 24753 with 12582 left 0 raw 8878301595 visits 5435463 sec 2395.63
+twin 31 board 35500740618 n 2 s 1 seen 3 with 3 left 0 raw 2678552 visits 113 sec 2395.71
+twin 32 board 39863001098 n 72 s 1 seen 2628 with 2439 left 0 raw 2390132170 visits 16195095 sec 2395.98
+twin 33 board 44023758922 n 43 s 1 seen 946 with 783 left 0 raw 558012720 visits 16633717 sec 2396.24
+twin 34 board 176096346154 n 7 s 1 seen 28 with 21 left 0 raw 13230761 visits 12761 sec 2396.34
+twin 35 board 39731200066 n 8 s 1 seen 36 with 31 left 0 raw 39127024 visits 26947 sec 2396.43
+twin 36 board 176228179978 n 69 s 1 seen 2415 with 2187 left 0 raw 1883261033 visits 22232809 sec 2396.82
+twin 37 board 39728791626 n 634 s 1 seen 201295 with 176831 left 0 raw 59612175420 visits 419952398 sec 2402.97
+twin 38 board 39730872394 n 59 s 1 seen 1770 with 1731 left 0 raw 787353585 visits 18801993 sec 2403.31
+twin 39 board 39862992938 n 68 s 1 seen 2346 with 1608 left 0 raw 1326458251 visits 3872955 sec 2403.44
+twin 40 board 176228044805 n 238 s 1 seen 28441 with 27152 left 0 raw 21436746196 visits 182853658 sec 2405.77
+twin 41 board 39729659978 n 471 s 1 seen 111156 with 102525 left 0 raw 48211594883 visits 583682728 sec 2411.46
+twin 42 board 176103358505 n 222 s 1 seen 24753 with 18858 left 0 raw 15694294700 visits 42370005 sec 2412.31
+twin 43 board 39729791058 n 229 s 1 seen 26335 with 19759 left 0 raw 8937854166 visits 22407902 sec 2412.94
+twin 44 board 39731200336 n 90 s 1 seen 4095 with 3726 left 0 raw 2808221841 visits 92765651 sec 2413.72
+twin 45 board 35468118082 n 8 s 1 seen 36 with 14 left 0 raw 31366219 visits 5487 sec 2413.82
+twin 46 board 4539785937192 n 22 s 1 seen 253 with 232 left 0 raw 340340800 visits 5956885 sec 2413.97
+twin 47 board 39729659986 n 64 s 1 seen 2080 with 1159 left 0 raw 695728308 visits 2545706 sec 2414.09
+twin 48 board 39862833157 n 56 s 1 seen 1596 with 1491 left 0 raw 1512383857 visits 9718682 sec 2414.38
+twin 49 board 35500757002 n 1 s 1 seen 1 with 0 left 0 raw 1125678 visits 0 sec 2414.49
+twin 50 board 39862992937 n 36 s 1 seen 666 with 645 left 0 raw 324385683 visits 20375877 sec 2414.77
+twin 51 board 35468117025 n 6 s 1 seen 21 with 19 left 0 raw 48423169 visits 550892 sec 2414.88
+twin 52 board 39730872362 n 26 s 1 seen 351 with 309 left 0 raw 221114387 visits 149291 sec 2414.97
+twin 53 board 1376814113 n 2 s 2 seen 6 with 5 left 0 raw 8977297 visits 31837 sec 2415.19
+twin 54 board 1375815746 n 2 s 1 seen 3 with 2 left 0 raw 3420567 visits 2114 sec 2415.29
+twin 55 board 39862968330 n 18 s 1 seen 171 with 163 left 0 raw 133071516 visits 3399386 sec 2415.43
+twin 56 board 176228044809 n 17 s 1 seen 153 with 133 left 0 raw 164266523 visits 1799541 sec 2415.56
+twin 57 board 39730880522 n 104 s 1 seen 5460 with 5430 left 0 raw 3039612382 visits 38463852 sec 2416.21
+twin 58 board 35436167336 n 40 s 1 seen 820 with 550 left 0 raw 717663048 visits 248082 sec 2416.33
+twin 59 board 39729135637 n 307 s 1 seen 47278 with 36695 left 0 raw 13171875560 visits 15511286 sec 2417.42
+twin 60 board 35436232872 n 19 s 1 seen 190 with 164 left 0 raw 192777904 visits 97905 sec 2417.53
+twin 61 board 35436232786 n 7 s 1 seen 28 with 12 left 0 raw 46078142 visits 39 sec 2417.6
+twin 62 board 39730872402 n 8 s 1 seen 36 with 23 left 0 raw 19193458 visits 229678 sec 2417.68
+twin 63 board 39730880530 n 92 s 1 seen 4278 with 3823 left 0 raw 2362354127 visits 33063547 sec 2418.16
+twin 64 board 44025839690 n 32 s 1 seen 528 with 513 left 0 raw 397220502 visits 25355945 sec 2418.48
+twin 65 board 39862829077 n 15 s 1 seen 120 with 76 left 0 raw 84553182 visits 938457 sec 2418.62
+twin 66 board 4535796891944 n 25 s 1 seen 325 with 305 left 0 raw 389522286 visits 4813890 sec 2418.74
+twin 67 board 39728791634 n 73 s 1 seen 2701 with 1847 left 0 raw 709249561 visits 1626969 sec 2418.92
+twin 68 board 39862837266 n 7 s 1 seen 28 with 19 left 0 raw 34159587 visits 254222 sec 2419.04
+twin 69 board 39731134632 n 14 s 1 seen 105 with 93 left 0 raw 66759563 visits 151520 sec 2419.16
+twin 70 board 176104669512 n 6 s 1 seen 21 with 17 left 0 raw 19521865 visits 125503 sec 2419.26
+twin 71 board 176099164705 n 20 s 1 seen 210 with 180 left 0 raw 193916290 visits 739675 sec 2419.39
+twin 72 board 39728791618 n 55 s 1 seen 1540 with 1276 left 0 raw 942761739 visits 40433558 sec 2419.76
+twin 73 board 176096411944 n 3 s 2 seen 12 with 11 left 0 raw 8019455 visits 353852 sec 2419.98
+twin 74 board 176102588498 n 134 s 1 seen 9045 with 7598 left 0 raw 5215018476 visits 12212335 sec 2420.36
+twin 75 board 176096411690 n 138 s 1 seen 9591 with 8997 left 0 raw 6196654797 visits 159865588 sec 2421.57
+twin 76 board 39862992933 n 23 s 1 seen 276 with 246 left 0 raw 190392435 visits 9818978 sec 2421.73
+twin 77 board 1342521385 n 8 s 1 seen 36 with 15 left 0 raw 19755370 visits 19813 sec 2421.85
+twin 78 board 39729135658 n 98 s 1 seen 4851 with 3952 left 0 raw 1541767307 visits 2545674 sec 2422.1
+twin 79 board 5637488682 n 84 s 1 seen 3570 with 3109 left 0 raw 1705705081 visits 447336 sec 2422.25
+twin 80 board 5637488681 n 48 s 1 seen 1176 with 510 left 0 raw 177143160 visits 43242 sec 2422.36
+twin 81 board 44025839657 n 150 s 1 seen 11325 with 9522 left 0 raw 5015405323 visits 23139591 sec 2422.81
+twin 82 board 39729823818 n 42 s 1 seen 903 with 654 left 0 raw 305373206 visits 3933070 sec 2423.02
+twin 83 board 176228171818 n 26 s 1 seen 351 with 161 left 0 raw 174674783 visits 98583 sec 2423.09
+twin 84 board 176228040741 n 28 s 1 seen 406 with 211 left 0 raw 212017022 visits 1084854 sec 2423.2
+twin 85 board 39731200021 n 51 s 1 seen 1326 with 1067 left 0 raw 743026312 visits 2755616 sec 2423.35
+twin 86 board 36507893842 n 40 s 1 seen 820 with 640 left 0 raw 301006341 visits 455213 sec 2423.47
+twin 87 board 44025847818 n 53 s 1 seen 1431 with 1326 left 0 raw 1100364635 visits 33544063 sec 2423.88
+twin 88 board 39729135653 n 13 s 1 seen 91 with 66 left 0 raw 61278257 visits 727135 sec 2424
+twin 89 board 39731134485 n 6 s 1 seen 21 with 3 left 0 raw 3364798 visits 4 sec 2424.12
+twin 90 board 44025847826 n 37 s 1 seen 703 with 503 left 0 raw 433536981 visits 37120 sec 2424.24
+twin 91 board 35502821512 n 18 s 1 seen 171 with 132 left 0 raw 235633174 visits 461827 sec 2424.4
+twin 92 board 39729659945 n 7 s 1 seen 28 with 28 left 0 raw 16310987 visits 376775 sec 2424.48
+twin 93 board 39862960149 n 9 s 1 seen 45 with 13 left 0 raw 46224667 visits 86 sec 2424.57
+twin 94 board 176099033424 n 24 s 1 seen 300 with 275 left 0 raw 224462910 visits 14868864 sec 2424.78
+twin 95 board 36507566154 n 91 s 2 seen 8372 with 8216 left 0 raw 3453051965 visits 20589618 sec 2425.43
+twin 96 board 39729119306 n 68 s 1 seen 2346 with 1844 left 0 raw 1303067573 visits 15595281 sec 2425.68
+twin 97 board 176096411730 n 80 s 1 seen 3240 with 3152 left 0 raw 2085962907 visits 98089449 sec 2426.51
+twin 98 board 176099033129 n 5 s 1 seen 15 with 12 left 0 raw 15881037 visits 5175 sec 2426.62
+twin 99 board 36512071764 n 8 s 1 seen 36 with 31 left 0 raw 36494486 visits 35340 sec 2426.72
+twin 100 board 176096411722 n 8 s 1 seen 36 with 35 left 0 raw 28653937 visits 416519 sec 2426.81
+twin 101 board 36574494741 n 23 s 1 seen 276 with 182 left 0 raw 277084014 visits 22625 sec 2426.93
+twin 102 board 44024102949 n 10 s 1 seen 55 with 24 left 0 raw 15569257 visits 226 sec 2427.01
+twin 103 board 35601295362 n 8 s 1 seen 36 with 36 left 0 raw 20475018 visits 64612 sec 2427.09
+twin 104 board 39862968340 n 2 s 1 seen 3 with 3 left 0 raw 5348765 visits 1686 sec 2427.18
+twin 105 board 39731134506 n 4 s 1 seen 10 with 7 left 0 raw 8531178 visits 549 sec 2427.24
+twin 106 board 176096411732 n 8 s 1 seen 36 with 34 left 0 raw 36409931 visits 23212 sec 2427.35
+twin 107 board 39729823826 n 21 s 1 seen 231 with 189 left 0 raw 74478523 visits 345900 sec 2427.45
+twin 108 board 35433824338 n 2 s 1 seen 3 with 0 left 0 raw 831105 visits 0 sec 2427.57
+twin 109 board 39731134548 n 1 s 1 seen 1 with 0 left 0 raw 1606502 visits 0 sec 2427.66
+twin 110 board 176098508874 n 56 s 1 seen 1596 with 1441 left 0 raw 901755179 visits 4039261 sec 2427.9
+twin 111 board 35433824330 n 34 s 1 seen 595 with 522 left 0 raw 119486084 visits 187234 sec 2427.96
+twin 112 board 39731200084 n 9 s 1 seen 45 with 38 left 0 raw 51612228 visits 28061 sec 2427.99
+twin 113 board 35467116618 n 15 s 1 seen 120 with 82 left 0 raw 34105165 visits 154914 sec 2428.11
+twin 114 board 39862960170 n 10 s 1 seen 55 with 32 left 0 raw 29406990 visits 43521 sec 2428.23
+twin 115 board 317832953877 n 1 s 1 seen 1 with 0 left 0 raw 1504096 visits 0 sec 2428.35
+twin 116 board 35469197394 n 35 s 1 seen 630 with 629 left 0 raw 310219546 visits 484409 sec 2428.49
+twin 117 board 39729053778 n 37 s 1 seen 703 with 458 left 0 raw 200954705 visits 91306 sec 2428.56
+twin 118 board 176099033172 n 1 s 1 seen 1 with 0 left 0 raw 1499944 visits 0 sec 2428.64
+twin 119 board 39863001106 n 51 s 1 seen 1326 with 1084 left 0 raw 644615168 visits 2094323 sec 2428.79
+twin 120 board 5637226578 n 8 s 1 seen 36 with 16 left 0 raw 6374216 visits 836 sec 2428.91
+twin 121 board 44025839656 n 45 s 1 seen 1035 with 764 left 0 raw 1322081205 visits 6379256 sec 2429.07
+twin 122 board 44025643304 n 27 s 1 seen 378 with 374 left 0 raw 149696450 visits 54151 sec 2429.19
+twin 123 board 39731134538 n 3 s 1 seen 6 with 0 left 0 raw 2639220 visits 0 sec 2429.26
+twin 124 board 5637750866 n 89 s 1 seen 4005 with 3037 left 0 raw 757620915 visits 5260808 sec 2429.48
+twin 125 board 1375817733 n 28 s 2 seen 812 with 753 left 0 raw 411932232 visits 1517436 sec 2429.71
+twin 126 board 176103358501 n 65 s 2 seen 4290 with 4016 left 0 raw 1489523097 visits 21670762 sec 2430.23
+twin 127 board 39729791013 n 7 s 1 seen 28 with 28 left 0 raw 13131328 visits 17849 sec 2430.32
+twin 128 board 39862960169 n 3 s 1 seen 6 with 0 left 0 raw 3329251 visits 0 sec 2430.43
+twin 129 board 39729659946 n 8 s 1 seen 36 with 36 left 0 raw 27115886 visits 5096174 sec 2430.58
+twin 130 board 4539785806120 n 19 s 1 seen 190 with 158 left 0 raw 207661814 visits 3273134 sec 2430.74
+twin 131 board 39731200037 n 29 s 1 seen 435 with 307 left 0 raw 201759609 visits 223678 sec 2430.87
+twin 132 board 39862833162 n 71 s 1 seen 2556 with 2440 left 0 raw 2251520581 visits 11456444 sec 2431.17
+twin 133 board 44025839696 n 9 s 1 seen 45 with 43 left 0 raw 114930115 visits 3003199 sec 2431.31
+twin 134 board 35469199426 n 8 s 1 seen 36 with 12 left 0 raw 26301068 visits 1093 sec 2431.43
+twin 135 board 39731200020 n 3 s 1 seen 6 with 4 left 0 raw 13925160 visits 26 sec 2431.55
+twin 136 board 39729823781 n 25 s 1 seen 325 with 276 left 0 raw 93901343 visits 406318 sec 2431.65
+twin 137 board 39729791050 n 33 s 1 seen 561 with 352 left 0 raw 262039172 visits 13688629 sec 2431.82
+twin 138 board 39731134546 n 8 s 1 seen 36 with 26 left 0 raw 16480221 visits 154 sec 2431.97
+twin 139 board 39729823785 n 14 s 1 seen 105 with 105 left 0 raw 32124818 visits 1026679 sec 2432.06
+twin 140 board 36578656340 n 3 s 1 seen 6 with 6 left 0 raw 3979904 visits 2492 sec 2432.13
+twin 141 board 39729135633 n 7 s 1 seen 28 with 16 left 0 raw 7560192 visits 763 sec 2432.22
+twin 142 board 1342865450 n 15 s 1 seen 120 with 114 left 0 raw 98259994 visits 5807 sec 2432.29
+twin 143 board 176098508968 n 48 s 1 seen 1176 with 1088 left 0 raw 704159048 visits 6122371 sec 2432.47
+twin 144 board 176096411812 n 6 s 1 seen 21 with 18 left 0 raw 7540165 visits 27698 sec 2432.55
+twin 145 board 176099033384 n 11 s 1 seen 66 with 63 left 0 raw 58294358 visits 652366 sec 2432.64
+twin 146 board 35502755976 n 16 s 1 seen 136 with 104 left 0 raw 83698750 visits 406893 sec 2432.73
+twin 147 board 39862829138 n 4 s 1 seen 10 with 3 left 0 raw 9807009 visits 9695 sec 2432.81
+twin 148 board 35601286177 n 4 s 1 seen 10 with 10 left 0 raw 22722948 visits 1014670 sec 2432.91
+twin 149 board 176098508837 n 59 s 1 seen 1770 with 1668 left 0 raw 927073241 visits 54626988 sec 2433.39
+twin 150 board 39862833161 n 7 s 1 seen 28 with 23 left 0 raw 18618540 visits 38437 sec 2433.52
+twin 151 board 44025647368 n 10 s 2 seen 110 with 110 left 0 raw 56226248 visits 53158 sec 2433.73
+twin 152 board 4539918975144 n 16 s 1 seen 136 with 127 left 0 raw 99564854 visits 4376894 sec 2433.89
+twin 153 board 4540058304808 n 34 s 1 seen 595 with 479 left 0 raw 505851591 visits 3761929 sec 2434.05
+twin 154 board 176099033170 n 14 s 1 seen 105 with 83 left 0 raw 82859867 visits 327980 sec 2434.15
+twin 155 board 176232202404 n 8 s 1 seen 36 with 20 left 0 raw 27011253 visits 3189984 sec 2434.27
+twin 156 board 39731200296 n 19 s 1 seen 190 with 175 left 0 raw 100048149 visits 398367 sec 2434.38
+twin 157 board 4552708325672 n 22 s 1 seen 253 with 237 left 0 raw 374073473 visits 5845477 sec 2434.54
+twin 158 board 176228204712 n 1 s 1 seen 1 with 1 left 0 raw 791780 visits 332 sec 2434.65
+twin 159 board 39862993064 n 1 s 1 seen 1 with 1 left 0 raw 803846 visits 15668 sec 2434.77
+twin 160 board 36578656338 n 6 s 1 seen 21 with 21 left 0 raw 19244689 visits 101301 sec 2434.87
+twin 161 board 35435913236 n 22 s 1 seen 253 with 229 left 0 raw 263343647 visits 765074 sec 2434.95
+twin 162 board 39730872386 n 6 s 1 seen 21 with 20 left 0 raw 16905309 visits 13881 sec 2435.07
+twin 163 board 1375817737 n 3 s 1 seen 6 with 5 left 0 raw 2142088 visits 130 sec 2435.14
+twin 164 board 36641767465 n 2 s 1 seen 3 with 2 left 0 raw 2744457 visits 440 sec 2435.25
+twin 165 board 39862837268 n 4 s 1 seen 10 with 10 left 0 raw 6716152 visits 33982 sec 2435.35
+twin 166 board 39731200148 n 13 s 1 seen 91 with 79 left 0 raw 52963130 visits 285872 sec 2435.46
+twin 167 board 35469207554 n 1 s 1 seen 1 with 0 left 0 raw 1347076 visits 0 sec 2435.57
+twin 168 board 5637816402 n 27 s 1 seen 378 with 105 left 0 raw 152213021 visits 912 sec 2435.64
+twin 169 board 35469205522 n 6 s 1 seen 21 with 21 left 0 raw 12059293 visits 1235 sec 2435.72
+twin 170 board 35502751912 n 1 s 1 seen 1 with 0 left 0 raw 1634944 visits 0 sec 2435.84
+twin 171 board 1342521386 n 14 s 1 seen 105 with 100 left 0 raw 47765940 visits 34062 sec 2435.95
+twin 172 board 176099033130 n 2 s 1 seen 3 with 2 left 0 raw 4269060 visits 310338 sec 2436.04
+twin 173 board 39729135657 n 60 s 1 seen 1830 with 1736 left 0 raw 604997555 visits 1481945 sec 2436.22
+twin 174 board 1342865428 n 5 s 1 seen 15 with 9 left 0 raw 17009076 visits 998 sec 2436.35
+twin 175 board 39729119273 n 29 s 1 seen 435 with 176 left 0 raw 363979210 visits 81804 sec 2436.49
+twin 176 board 1375813669 n 24 s 1 seen 300 with 258 left 0 raw 138487875 visits 126672 sec 2436.56
+twin 177 board 1342865429 n 3 s 1 seen 6 with 0 left 0 raw 3098859 visits 0 sec 2436.66
+twin 178 board 176099033125 n 37 s 1 seen 703 with 584 left 0 raw 440932334 visits 2430868 sec 2436.78
+twin 179 board 39862993044 n 9 s 1 seen 45 with 24 left 0 raw 6634292 visits 33521 sec 2436.89
+twin 180 board 5637832725 n 29 s 2 seen 870 with 599 left 0 raw 197242297 visits 240530 sec 2437.1
+twin 181 board 1343389717 n 30 s 1 seen 465 with 292 left 0 raw 345616720 visits 1745030 sec 2437.21
+twin 182 board 176102573122 n 2 s 1 seen 3 with 3 left 0 raw 6008981 visits 12 sec 2437.32
+twin 183 board 36512727077 n 1 s 1 seen 1 with 1 left 0 raw 1874612 visits 4 sec 2437.4
+twin 184 board 34368406049 n 2 s 1 seen 3 with 2 left 0 raw 2434705 visits 86 sec 2437.49
+twin 185 board 36645904656 n 2 s 1 seen 3 with 3 left 0 raw 4226072 visits 1695 sec 2437.55
+twin 186 board 39862992978 n 24 s 1 seen 300 with 155 left 0 raw 230931365 visits 4465 sec 2437.66
+twin 187 board 39729053770 n 9 s 1 seen 45 with 15 left 0 raw 32552590 visits 414 sec 2437.79
+twin 188 board 44024102986 n 17 s 1 seen 153 with 93 left 0 raw 49044583 visits 145156 sec 2437.93
+twin 189 board 39729823786 n 6 s 1 seen 21 with 8 left 0 raw 10885889 visits 704 sec 2438.06
+twin 190 board 5637750825 n 8 s 2 seen 72 with 45 left 0 raw 37564784 visits 871230 sec 2438.26
+twin 191 board 44024102996 n 6 s 1 seen 21 with 8 left 0 raw 18832526 visits 513 sec 2438.31
+twin 192 board 5637750826 n 17 s 1 seen 153 with 93 left 0 raw 49327809 visits 53820 sec 2438.37
+twin 193 board 39862960165 n 2 s 1 seen 3 with 3 left 0 raw 2661330 visits 139 sec 2438.47
+twin 194 board 39729135700 n 9 s 1 seen 45 with 30 left 0 raw 28391454 visits 559938 sec 2438.54
+twin 195 board 39729119298 n 31 s 1 seen 496 with 339 left 0 raw 371127627 visits 3745466 sec 2438.65
+twin 196 board 5637750858 n 9 s 1 seen 45 with 36 left 0 raw 24981241 visits 20126 sec 2438.76
+twin 197 board 2416263242 n 6 s 1 seen 21 with 8 left 0 raw 18821270 visits 753 sec 2438.82
+twin 198 board 176096411685 n 41 s 1 seen 861 with 736 left 0 raw 504331655 visits 18289041 sec 2439.04
+twin 199 board 176103358760 n 17 s 1 seen 153 with 112 left 0 raw 158554980 visits 8776092 sec 2439.23
+twin 200 board 1342521418 n 6 s 1 seen 21 with 8 left 0 raw 10874633 visits 944 sec 2439.35
+twin 201 board 36645773584 n 1 s 1 seen 1 with 1 left 0 raw 2411210 visits 8 sec 2439.45
+twin 202 board 39729135690 n 15 s 1 seen 120 with 107 left 0 raw 70801597 visits 1951248 sec 2439.59
+twin 203 board 39862992929 n 8 s 1 seen 36 with 31 left 0 raw 56315356 visits 1717 sec 2439.67
+twin 204 board 39862992962 n 8 s 1 seen 36 with 34 left 0 raw 42538020 visits 6349 sec 2439.78
+twin 205 board 176102589008 n 4 s 1 seen 10 with 9 left 0 raw 4431640 visits 2108 sec 2439.86
+twin 206 board 44024627241 n 3 s 1 seen 6 with 6 left 0 raw 1316377 visits 306 sec 2439.94
+twin 207 board 39729119253 n 11 s 1 seen 66 with 20 left 0 raw 24187125 visits 19061 sec 2440.08
+twin 208 board 44024627282 n 4 s 1 seen 10 with 8 left 0 raw 6764623 visits 66906 sec 2440.21
+twin 209 board 39862703105 n 4 s 2 seen 20 with 15 left 0 raw 37473580 visits 1688387 sec 2440.47
+twin 210 board 44024627284 n 1 s 1 seen 1 with 1 left 0 raw 728924 visits 18 sec 2440.57
+twin 211 board 35502821640 n 1 s 1 seen 1 with 1 left 0 raw 306484 visits 2 sec 2440.65
+twin 212 board 44024627221 n 1 s 1 seen 1 with 1 left 0 raw 744292 visits 12 sec 2440.75
+twin 213 board 44024627237 n 34 s 1 seen 595 with 563 left 0 raw 173298964 visits 196234 sec 2440.89
+twin 214 board 39862829096 n 4 s 1 seen 10 with 8 left 0 raw 19372544 visits 192 sec 2441.03
+twin 215 board 4539919106216 n 12 s 4 seen 312 with 312 left 0 raw 193891559 visits 10403709 sec 2441.53
+twin 216 board 35502755850 n 4 s 1 seen 10 with 8 left 0 raw 9300664 visits 400652 sec 2441.67
+twin 217 board 35469197354 n 3 s 1 seen 6 with 6 left 0 raw 4716584 visits 1736 sec 2441.79
+twin 218 board 44025647114 n 7 s 1 seen 28 with 27 left 0 raw 36414439 visits 5119 sec 2441.9
+twin 219 board 4535788536864 n 4 s 1 seen 10 with 9 left 0 raw 11955808 visits 241479 sec 2442.01
+twin 220 board 35434086482 n 8 s 1 seen 36 with 34 left 0 raw 10120515 visits 6981 sec 2442.13
+twin 221 board 176228171850 n 6 s 1 seen 21 with 16 left 0 raw 16685832 visits 71505 sec 2442.29
+twin 222 board 39729791042 n 1 s 1 seen 1 with 0 left 0 raw 947596 visits 0 sec 2442.34
+twin 223 board 44023578661 n 3 s 1 seen 6 with 5 left 0 raw 3932975 visits 130 sec 2442.39
+twin 224 board 39862992980 n 6 s 1 seen 21 with 21 left 0 raw 5528402 visits 295 sec 2442.49
+twin 225 board 39729823810 n 1 s 1 seen 1 with 0 left 0 raw 1088652 visits 0 sec 2442.57
+twin 226 board 39730872361 n 7 s 2 seen 56 with 49 left 0 raw 20695088 visits 250304 sec 2442.74
+twin 227 board 35601287234 n 1 s 1 seen 1 with 0 left 0 raw 611818 visits 0 sec 2442.89
+twin 228 board 35469197392 n 3 s 1 seen 6 with 6 left 0 raw 11449192 visits 506 sec 2442.97
+twin 229 board 35436233032 n 2 s 1 seen 3 with 1 left 0 raw 5185645 visits 88 sec 2443.09
+twin 230 board 35436233000 n 4 s 1 seen 10 with 8 left 0 raw 10698493 visits 25197 sec 2443.15
+twin 231 board 35436233040 n 4 s 1 seen 10 with 5 left 0 raw 17384061 visits 12779 sec 2443.27
+twin 232 board 39729102869 n 3 s 1 seen 6 with 0 left 0 raw 9377835 visits 0 sec 2443.34
+twin 233 board 35469197396 n 9 s 1 seen 45 with 44 left 0 raw 41490610 visits 5188 sec 2443.46
+twin 234 board 39862829089 n 2 s 1 seen 3 with 2 left 0 raw 2969432 visits 498 sec 2443.58
+twin 235 board 171820188240 n 36 s 1 seen 666 with 650 left 0 raw 786254728 visits 41196990 sec 2443.85
+twin 236 board 36512071722 n 1 s 1 seen 1 with 1 left 0 raw 1454818 visits 4 sec 2443.97
+twin 237 board 39862960202 n 1 s 1 seen 1 with 0 left 0 raw 1473022 visits 0 sec 2444.06
+twin 238 board 317830012946 n 6 s 1 seen 21 with 9 left 0 raw 33524454 visits 3176 sec 2444.16
+twin 239 board 1343389770 n 13 s 2 seen 182 with 104 left 0 raw 48528387 visits 32945 sec 2444.41
+twin 240 board 171818091554 n 1 s 1 seen 1 with 1 left 0 raw 2810544 visits 2 sec 2444.51
+twin 241 board 36508565586 n 14 s 1 seen 105 with 100 left 0 raw 59990060 visits 121682 sec 2444.63
+twin 242 board 44023758890 n 10 s 1 seen 55 with 55 left 0 raw 10519784 visits 2490 sec 2444.74
+twin 243 board 36512071976 n 1 s 1 seen 1 with 1 left 0 raw 413854 visits 4 sec 2444.84
+twin 244 board 176103358506 n 10 s 2 seen 110 with 72 left 0 raw 47604347 visits 3359002 sec 2445.03
+twin 245 board 277365281 n 2 s 1 seen 3 with 3 left 0 raw 1220220 visits 1091 sec 2445.12
+twin 246 board 1375815748 n 4 s 1 seen 10 with 9 left 0 raw 2890586 visits 6128 sec 2445.24
+twin 247 board 44023758930 n 2 s 1 seen 3 with 1 left 0 raw 1013177 visits 849 sec 2445.32
+twin 248 board 269647946 n 2 s 1 seen 3 with 3 left 0 raw 2057085 visits 374 sec 2445.43
+twin 249 board 35469199428 n 9 s 1 seen 45 with 36 left 0 raw 37670140 visits 12483 sec 2445.51
+twin 250 board 36507566164 n 3 s 1 seen 6 with 4 left 0 raw 3451155 visits 89 sec 2445.62
+twin 251 board 35435913234 n 2 s 1 seen 3 with 3 left 0 raw 4696575 visits 133 sec 2445.75
+twin 252 board 35435913226 n 2 s 1 seen 3 with 3 left 0 raw 3709116 visits 4359 sec 2445.84
+twin 253 board 36508434514 n 1 s 1 seen 1 with 1 left 0 raw 641452 visits 2 sec 2445.94
+twin 254 board 44024627242 n 11 s 1 seen 66 with 65 left 0 raw 20546059 visits 212481 sec 2446.06
+twin 255 board 4539918975272 n 2 s 2 seen 6 with 3 left 0 raw 5349099 visits 918284 sec 2446.26
+twin 256 board 176099164752 n 5 s 1 seen 15 with 14 left 0 raw 9005099 visits 120711 sec 2446.33
+twin 257 board 35434152018 n 2 s 1 seen 3 with 2 left 0 raw 1763000 visits 10644 sec 2446.4
+twin 258 board 39729119274 n 5 s 1 seen 15 with 5 left 0 raw 8641638 visits 52935 sec 2446.48
+twin 259 board 36507910228 n 1 s 1 seen 1 with 0 left 0 raw 177960 visits 0 sec 2446.59
+twin 260 board 44023758932 n 2 s 1 seen 3 with 2 left 0 raw 2751945 visits 3795 sec 2446.69
+twin 261 board 35469207556 n 4 s 1 seen 10 with 4 left 0 raw 8855276 visits 218 sec 2446.82
+twin 262 board 269647893 n 6 s 1 seen 21 with 17 left 0 raw 11108974 visits 24751 sec 2446.88
+twin 263 board 269041738 n 1 s 1 seen 1 with 1 left 0 raw 177450 visits 30 sec 2446.97
+twin 264 board 39729119269 n 5 s 1 seen 15 with 7 left 0 raw 6319942 visits 92480 sec 2447.05
+twin 265 board 39729135696 n 1 s 1 seen 1 with 1 left 0 raw 1276404 visits 2 sec 2447.13
+twin 266 board 1342865426 n 1 s 1 seen 1 with 1 left 0 raw 1267254 visits 2 sec 2447.23
+twin 267 board 39729659913 n 1 s 1 seen 1 with 0 left 0 raw 873590 visits 0 sec 2447.33
+twin 268 board 44024102992 n 1 s 1 seen 1 with 1 left 0 raw 1267790 visits 2 sec 2447.42
+twin 269 board 1342521410 n 1 s 1 seen 1 with 1 left 0 raw 952880 visits 2 sec 2447.54
+twin 270 board 36576497796 n 1 s 1 seen 1 with 0 left 0 raw 832806 visits 0 sec 2447.65
+twin 271 board 36574416901 n 1 s 1 seen 1 with 1 left 0 raw 953416 visits 2 sec 2447.77
+twin 272 board 39728791594 n 1 s 1 seen 1 with 1 left 0 raw 897666 visits 2 sec 2447.85
+twin 273 board 39729659925 n 1 s 1 seen 1 with 0 left 0 raw 386260 visits 0 sec 2447.93
+twin 274 board 39730872360 n 1 s 2 seen 2 with 1 left 0 raw 4008496 visits 26781 sec 2448.13
+twin 275 board 44024102953 n 3 s 1 seen 6 with 4 left 0 raw 2103989 visits 15 sec 2448.24
+twin 276 board 5637750868 n 3 s 1 seen 6 with 0 left 0 raw 2092445 visits 0 sec 2448.36
+twin 277 board 1376813138 n 1 s 1 seen 1 with 1 left 0 raw 2030594 visits 136 sec 2448.43
+twin 278 board 176098508964 n 3 s 1 seen 6 with 3 left 0 raw 3673900 visits 2356 sec 2448.5
+twin 279 board 36578656293 n 5 s 1 seen 15 with 15 left 0 raw 6767566 visits 133627 sec 2448.62
+twin 280 board 44023758889 n 3 s 1 seen 6 with 0 left 0 raw 1891486 visits 0 sec 2448.72
+twin 281 board 176102588500 n 6 s 1 seen 21 with 10 left 0 raw 14908760 visits 59566 sec 2448.84
+twin 282 board 36578660357 n 2 s 1 seen 3 with 3 left 0 raw 1962519 visits 107871 sec 2448.94
+twin 283 board 35435905066 n 1 s 1 seen 1 with 1 left 0 raw 1714714 visits 248 sec 2449.02
+twin 284 board 39731200018 n 1 s 1 seen 1 with 1 left 0 raw 401912 visits 14 sec 2449.12
+twin 285 board 36576563464 n 1 s 1 seen 1 with 1 left 0 raw 375972 visits 24 sec 2449.23
+twin 286 board 35502753860 n 2 s 1 seen 3 with 3 left 0 raw 1960148 visits 267 sec 2449.34
+twin 287 board 36641767498 n 19 s 1 seen 190 with 183 left 0 raw 154626338 visits 10660622 sec 2449.51
+twin 288 board 36512727122 n 1 s 1 seen 1 with 1 left 0 raw 1527132 visits 100 sec 2449.62
+twin 289 board 36512727376 n 4 s 1 seen 10 with 9 left 0 raw 20096564 visits 3600 sec 2449.74
+twin 290 board 39728989250 n 3 s 1 seen 6 with 4 left 0 raw 6385044 visits 60309 sec 2449.85
+twin 291 board 35467118658 n 4 s 1 seen 10 with 8 left 0 raw 11913787 visits 4750 sec 2449.93
+twin 292 board 176096411976 n 1 s 1 seen 1 with 1 left 0 raw 1385194 visits 64 sec 2450
+twin 293 board 39728531522 n 1 s 1 seen 1 with 0 left 0 raw 1707286 visits 0 sec 2450.13
+twin 294 board 39729135634 n 1 s 1 seen 1 with 1 left 0 raw 201172 visits 10 sec 2450.17
+twin 295 board 39728595018 n 3 s 1 seen 6 with 6 left 0 raw 2332077 visits 148 sec 2450.26
+twin 296 board 35502751892 n 1 s 1 seen 1 with 1 left 0 raw 266422 visits 12 sec 2450.38
+twin 297 board 176096346186 n 1 s 1 seen 1 with 0 left 0 raw 1368522 visits 0 sec 2450.48
+twin 298 board 35435848208 n 1 s 1 seen 1 with 1 left 0 raw 1426510 visits 26 sec 2450.57
+twin 299 board 35434168362 n 1 s 1 seen 1 with 0 left 0 raw 1048098 visits 0 sec 2450.65
+twin 300 board 176098509128 n 6 s 1 seen 21 with 15 left 0 raw 24670031 visits 35147 sec 2450.73
+twin 301 board 39729102930 n 18 s 1 seen 171 with 153 left 0 raw 259316421 visits 272287 sec 2450.85
+twin 302 board 35469197353 n 8 s 1 seen 36 with 31 left 0 raw 39341473 visits 1806471 sec 2450.99
+twin 303 board 36645765268 n 3 s 1 seen 6 with 6 left 0 raw 5022825 visits 114369 sec 2451.1
+twin 304 board 39862800648 n 3 s 1 seen 6 with 6 left 0 raw 4950429 visits 17911 sec 2451.22
+twin 305 board 35500675082 n 1 s 1 seen 1 with 0 left 0 raw 1094964 visits 0 sec 2451.32
+twin 306 board 36578656297 n 1 s 1 seen 1 with 1 left 0 raw 280172 visits 12 sec 2451.44
+twin 307 board 36578660361 n 1 s 1 seen 1 with 1 left 0 raw 408394 visits 12 sec 2451.53
+twin 308 board 35469205524 n 3 s 1 seen 6 with 5 left 0 raw 4496344 visits 10 sec 2451.64
+twin 309 board 36512071721 n 1 s 1 seen 1 with 1 left 0 raw 399794 visits 12 sec 2451.76
+twin 310 board 36574414914 n 4 s 1 seen 10 with 8 left 0 raw 10804108 visits 659 sec 2451.83
+twin 311 board 44024102994 n 1 s 1 seen 1 with 0 left 0 raw 149532 visits 0 sec 2451.94
+twin 312 board 2417262633 n 3 s 1 seen 6 with 6 left 0 raw 1524667 visits 150 sec 2452.05
+twin 313 board 39731200164 n 3 s 1 seen 6 with 3 left 0 raw 2493622 visits 27867 sec 2452.09
+twin 314 board 36507566162 n 3 s 1 seen 6 with 4 left 0 raw 3463659 visits 89 sec 2452.21
+twin 315 board 36507910226 n 1 s 1 seen 1 with 0 left 0 raw 640694 visits 0 sec 2452.3
+twin 316 board 35434692650 n 1 s 1 seen 1 with 0 left 0 raw 147198 visits 0 sec 2452.39
+twin 317 board 39729119316 n 9 s 1 seen 45 with 13 left 0 raw 22052661 visits 276 sec 2452.47
+twin 318 board 35434692649 n 1 s 1 seen 1 with 0 left 0 raw 149282 visits 0 sec 2452.55
+twin 319 board 35435905108 n 4 s 1 seen 10 with 6 left 0 raw 10957319 visits 728 sec 2452.67
+twin 320 board 35468117058 n 2 s 1 seen 3 with 1 left 0 raw 1557556 visits 14 sec 2452.78
+twin 321 board 36509646932 n 4 s 1 seen 10 with 9 left 0 raw 6868753 visits 3712 sec 2452.82
+twin 322 board 35567861802 n 9 s 1 seen 45 with 43 left 0 raw 40918003 visits 137275 sec 2452.9
+twin 323 board 36509655060 n 1 s 1 seen 1 with 0 left 0 raw 364320 visits 0 sec 2452.99
+twin 324 board 36512727124 n 1 s 1 seen 1 with 1 left 0 raw 989048 visits 2 sec 2453.11
+twin 325 board 36574412821 n 3 s 1 seen 6 with 4 left 0 raw 5552231 visits 1892 sec 2453.21
+twin 326 board 36512727632 n 4 s 1 seen 10 with 9 left 0 raw 14915971 visits 247347 sec 2453.32
+twin 327 board 35468116042 n 1 s 1 seen 1 with 0 left 0 raw 518062 visits 0 sec 2453.44
+twin 328 board 36512596052 n 1 s 1 seen 1 with 1 left 0 raw 848688 visits 2 sec 2453.57
+twin 329 board 36574478357 n 3 s 1 seen 6 with 4 left 0 raw 5096483 visits 95 sec 2453.67
+twin 330 board 35468148810 n 1 s 1 seen 1 with 0 left 0 raw 496168 visits 0 sec 2453.78
+twin 331 board 35436102816 n 10 s 1 seen 55 with 53 left 0 raw 63332062 visits 2424709 sec 2453.9
+twin 332 board 39729659937 n 4 s 1 seen 10 with 5 left 0 raw 7923136 visits 63961 sec 2453.98
+twin 333 board 35469205520 n 1 s 1 seen 1 with 1 left 0 raw 1606976 visits 2 sec 2454.05
+twin 334 board 35433807946 n 1 s 1 seen 1 with 0 left 0 raw 682938 visits 0 sec 2454.13
+twin 335 board 176228012037 n 1 s 4 seen 4 with 3 left 0 raw 7205504 visits 8112 sec 2454.52
+twin 336 board 35434086484 n 1 s 1 seen 1 with 0 left 0 raw 342846 visits 0 sec 2454.61
+twin 337 board 36512596304 n 1 s 1 seen 1 with 1 left 0 raw 3137298 visits 28 sec 2454.69
+twin 338 board 35601321994 n 4 s 1 seen 10 with 9 left 0 raw 10954653 visits 238204 sec 2454.79
+twin 339 board 36509646922 n 5 s 1 seen 15 with 14 left 0 raw 8833734 visits 123245 sec 2454.9
+twin 340 board 176098378818 n 1 s 1 seen 1 with 1 left 0 raw 3732036 visits 126 sec 2455.01
+twin 341 board 35601290242 n 2 s 1 seen 3 with 1 left 0 raw 4361829 visits 12 sec 2455.1
+twin 342 board 35568001044 n 1 s 1 seen 1 with 1 left 0 raw 2179472 visits 8 sec 2455.15
+twin 343 board 35469201418 n 1 s 1 seen 1 with 1 left 0 raw 969034 visits 32 sec 2455.26
+twin 344 board 35601290241 n 1 s 1 seen 1 with 0 left 0 raw 1145928 visits 0 sec 2455.38
+twin 345 board 36511687184 n 1 s 1 seen 1 with 1 left 0 raw 1358248 visits 204 sec 2455.49
+twin 346 board 34401698882 n 1 s 1 seen 1 with 1 left 0 raw 1370314 visits 2406 sec 2455.59
+twin 347 board 35500761108 n 1 s 1 seen 1 with 1 left 0 raw 1978696 visits 2 sec 2455.71
+twin 348 board 39862960168 n 1 s 1 seen 1 with 0 left 0 raw 2097514 visits 0 sec 2455.83
+twin 349 board 171841683792 n 1 s 1 seen 1 with 1 left 0 raw 1831190 visits 44 sec 2455.95
+twin 350 board 35467053122 n 1 s 1 seen 1 with 1 left 0 raw 1318272 visits 412 sec 2456.07
+twin 351 board 35469197352 n 1 s 1 seen 1 with 1 left 0 raw 2321112 visits 13266 sec 2456.19
+twin 352 board 44025839688 n 1 s 1 seen 1 with 1 left 0 raw 4449718 visits 411706 sec 2456.27
+twin 353 board 39731134481 n 1 s 1 seen 1 with 0 left 0 raw 181982 visits 0 sec 2456.4
+twin 354 board 36574482437 n 5 s 1 seen 15 with 8 left 0 raw 15273919 visits 12472 sec 2456.43
+twin 355 board 35567861797 n 1 s 1 seen 1 with 1 left 0 raw 300824 visits 26 sec 2456.54
+twin 356 board 39862992964 n 1 s 1 seen 1 with 1 left 0 raw 307630 visits 26 sec 2456.58
+twin 357 board 35436167252 n 1 s 1 seen 1 with 0 left 0 raw 472522 visits 0 sec 2456.65
+twin 358 board 36641767592 n 1 s 1 seen 1 with 0 left 0 raw 1140838 visits 0 sec 2456.73
+twin 359 board 36645896848 n 1 s 1 seen 1 with 1 left 0 raw 1152910 visits 6 sec 2456.82
+twin 360 board 277365793 n 3 s 1 seen 6 with 6 left 0 raw 8143707 visits 78258 sec 2456.93
+twin 361 board 36512727569 n 1 s 1 seen 1 with 0 left 0 raw 1006304 visits 0 sec 2457.02
+twin 362 board 36509974864 n 1 s 1 seen 1 with 1 left 0 raw 1587476 visits 2 sec 2457.12
+twin 363 board 36509974610 n 1 s 1 seen 1 with 1 left 0 raw 1575764 visits 10 sec 2457.19
+
+real	3m43.747s
+user	40m49.008s
+sys	0m9.983s
+0 Twinned0.db
+0 Twinned1.db
+0 Twinned10.db
+0 Twinned11.db
+0 Twinned2.db
+0 Twinned3.db
+0 Twinned4.db
+0 Twinned5.db
+0 Twinned6.db
+0 Twinned7.db
+0 Twinned8.db
+0 Twinned9.db
+0 total
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned0.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned1.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned10.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned11.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned2.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned3.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned4.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned5.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned6.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned7.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned8.db
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  Twinned9.db
+Thu Dec 24 10:20:53 CST 2026
+exit=0

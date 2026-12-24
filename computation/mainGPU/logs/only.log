@@ -1,0 +1,5 @@
+highest 138670 count 1016 types 364 cpu 0.058833
+mask input 1785441 total 1785441 representatives 64327 multiple 14259
+schedule d 2 groups 3904 vertices 43601378 charts 7266200 pairs 2122517397015 sec 9.26405
+input freePairs.bin count 37 candidates 24341896 rounds 38 comparisons 0 terminal 0 37 0 remain 0 cpu 34.2847
+exit=0

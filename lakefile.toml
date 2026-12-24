@@ -1,0 +1,13 @@
+name = "C7Bound"
+version = "1.0.0"
+defaultTargets = ["C7Bound"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "C7Bound"
+srcDir = "lean"
+roots = ["C7Bound", "Crossing", "Frames", "FromRoundTwo", "Joined", "Lift", "Packing", "RankCuts", "Sample", "Seal", "Slices", "Terminal", "ThreePairs", "Weighted"]

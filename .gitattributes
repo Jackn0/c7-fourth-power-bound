@@ -1,0 +1,8 @@
+* text=auto eol=lf
+*.gz binary
+*.xz binary
+*.xz.00 binary
+*.bin binary
+# These two byte-for-byte references carry whitespace from the catalogue/generator.
+computation/inputs/catalog33.txt -whitespace
+computation/main/priority.cpp -whitespace

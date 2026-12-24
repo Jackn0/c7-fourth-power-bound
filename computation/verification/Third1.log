@@ -1,0 +1,214 @@
+Thu Dec 24 10:01:16 CST 2026
+42fa6ed2b220901cb2437a191206039c2b174b6b63253cd9ade0f939642aacc5  third.cpp
+catalog 0 1
+catalog 1 49
+catalog 2 980
+catalog 3 10388
+catalog 4 63553
+catalog 5 229908
+catalog 6 486668
+catalog 7 576856
+catalog 8 346381
+catalog 9 81095
+catalog 10 980
+row 0 face 16405 choices 91 pairs 4186 tests 4102280 peak 28
+row 1 face 2097173 choices 82 pairs 3403 tests 3334940 peak 27
+row 2 face 16421 choices 91 pairs 4186 tests 4102280 peak 28
+row 3 face 2097189 choices 82 pairs 3403 tests 3334940 peak 27
+row 4 face 81925 choices 65 pairs 2145 tests 2102100 peak 32
+row 5 face 81929 choices 64 pairs 2080 tests 2038400 peak 31
+row 6 face 147465 choices 74 pairs 2775 tests 2719500 peak 29
+row 7 face 2162697 choices 82 pairs 3403 tests 3327100 peak 28
+row 8 face 2228233 choices 72 pairs 2628 tests 2560740 peak 27
+row 9 face 18874377 choices 73 pairs 2701 tests 2614640 peak 22
+row 10 face 16913 choices 60 pairs 1830 tests 1793400 peak 30
+row 11 face 2097681 choices 76 pairs 2926 tests 2865520 peak 27
+row 12 face 268435985 choices 73 pairs 2701 tests 2639140 peak 26
+row 13 face 81937 choices 91 pairs 4186 tests 4102280 peak 28
+row 14 face 147473 choices 76 pairs 2926 tests 2862580 peak 28
+row 15 face 2162705 choices 77 pairs 3003 tests 2937060 peak 25
+row 16 face 268501009 choices 110 pairs 6105 tests 5945660 peak 23
+row 17 face 2228241 choices 66 pairs 2211 tests 2152080 peak 24
+row 18 face 268566545 choices 106 pairs 5671 tests 5518380 peak 25
+row 19 face 10485777 choices 107 pairs 5778 tests 5627160 peak 26
+row 20 face 18874385 choices 84 pairs 3570 tests 3449600 peak 24
+row 21 face 285212689 choices 88 pairs 3916 tests 3772020 peak 23
+row 22 face 16929 choices 61 pairs 1891 tests 1853180 peak 30
+row 23 face 2097697 choices 62 pairs 1953 tests 1911980 peak 27
+row 24 face 268436001 choices 83 pairs 3486 tests 3412360 peak 27
+row 25 face 17441 choices 48 pairs 1176 tests 1152480 peak 29
+row 26 face 2098209 choices 55 pairs 1540 tests 1506260 peak 27
+row 27 face 2162721 choices 88 pairs 3916 tests 3835720 peak 27
+row 28 face 268501025 choices 116 pairs 6786 tests 6629700 peak 27
+row 29 face 2228257 choices 84 pairs 3570 tests 3486840 peak 26
+row 30 face 18945 choices 45 pairs 1035 tests 1014300 peak 28
+row 31 face 2099713 choices 67 pairs 2278 tests 2232440 peak 27
+row 32 face 20993 choices 45 pairs 1035 tests 1014300 peak 28
+row 33 face 2101761 choices 67 pairs 2278 tests 2232440 peak 27
+row 34 face 2164737 choices 45 pairs 1035 tests 1011360 peak 28
+row 35 face 2166785 choices 57 pairs 1653 tests 1619940 peak 28
+row 36 face 268505089 choices 102 pairs 5253 tests 5136180 peak 23
+row 37 face 269025281 choices 113 pairs 6441 tests 6288660 peak 22
+row 38 face 16426 choices 91 pairs 4186 tests 4102280 peak 28
+row 39 face 2097194 choices 82 pairs 3403 tests 3334940 peak 27
+row 40 face 16458 choices 91 pairs 4186 tests 4102280 peak 28
+row 41 face 2097226 choices 82 pairs 3403 tests 3334940 peak 27
+row 42 face 81930 choices 75 pairs 2850 tests 2793000 peak 33
+row 43 face 2162698 choices 82 pairs 3403 tests 3334940 peak 31
+row 44 face 2228234 choices 80 pairs 3240 tests 3167360 peak 29
+row 45 face 81938 choices 92 pairs 4278 tests 4192440 peak 29
+row 46 face 147474 choices 74 pairs 2775 tests 2703820 peak 28
+row 47 face 2162706 choices 78 pairs 3081 tests 3008600 peak 29
+row 48 face 268501010 choices 95 pairs 4560 tests 4448220 peak 27
+row 49 face 2228242 choices 73 pairs 2701 tests 2619540 peak 28
+row 50 face 268566546 choices 92 pairs 4278 tests 4162060 peak 26
+row 51 face 10485778 choices 71 pairs 2556 tests 2483320 peak 27
+row 52 face 18874386 choices 59 pairs 1770 tests 1712060 peak 25
+row 53 face 285212690 choices 65 pairs 2145 tests 2067800 peak 25
+row 54 face 17442 choices 52 pairs 1378 tests 1350440 peak 28
+row 55 face 2098210 choices 49 pairs 1225 tests 1198540 peak 26
+row 56 face 268436514 choices 59 pairs 1770 tests 1725780 peak 27
+row 57 face 147490 choices 83 pairs 3486 tests 3416280 peak 28
+row 58 face 2162722 choices 72 pairs 2628 tests 2569560 peak 27
+row 59 face 268501026 choices 81 pairs 3321 tests 3234000 peak 27
+row 60 face 2228258 choices 71 pairs 2556 tests 2490180 peak 24
+row 61 face 268566562 choices 105 pairs 5565 tests 5403720 peak 24
+row 62 face 18874402 choices 86 pairs 3741 tests 3622080 peak 23
+row 63 face 285212706 choices 95 pairs 4560 tests 4413920 peak 24
+row 64 face 17474 choices 56 pairs 1596 tests 1564080 peak 29
+row 65 face 2098242 choices 51 pairs 1326 tests 1298500 peak 28
+row 66 face 268436546 choices 63 pairs 2016 tests 1969800 peak 28
+row 67 face 2162754 choices 60 pairs 1830 tests 1792420 peak 32
+row 68 face 2228290 choices 82 pairs 3403 tests 3323180 peak 27
+row 69 face 2164738 choices 59 pairs 1770 tests 1730680 peak 28
+row 70 face 2166786 choices 60 pairs 1830 tests 1789480 peak 26
+row 71 face 268505090 choices 74 pairs 2775 tests 2706760 peak 24
+row 72 face 2232322 choices 50 pairs 1275 tests 1245580 peak 25
+row 73 face 268570626 choices 80 pairs 3240 tests 3159520 peak 25
+row 74 face 285216770 choices 88 pairs 3916 tests 3795540 peak 23
+row 75 face 2170882 choices 50 pairs 1275 tests 1249500 peak 33
+row 76 face 2097300 choices 81 pairs 3321 tests 3250660 peak 30
+row 77 face 268435604 choices 86 pairs 3741 tests 3662260 peak 27
+row 78 face 81940 choices 103 pairs 5356 tests 5248880 peak 30
+row 79 face 268451860 choices 131 pairs 8646 tests 8449560 peak 28
+row 80 face 2162708 choices 100 pairs 5050 tests 4946060 peak 32
+row 81 face 268501012 choices 128 pairs 8256 tests 8079120 peak 29
+row 82 face 2228244 choices 88 pairs 3916 tests 3819060 peak 30
+row 83 face 268566548 choices 111 pairs 6216 tests 6075020 peak 29
+row 84 face 10485780 choices 88 pairs 3916 tests 3829840 peak 30
+row 85 face 2097316 choices 96 pairs 4656 tests 4558960 peak 28
+row 86 face 268435620 choices 81 pairs 3321 tests 3250660 peak 26
+row 87 face 268451876 choices 119 pairs 7140 tests 6973680 peak 26
+row 88 face 268468260 choices 102 pairs 5253 tests 5126380 peak 25
+row 89 face 2162724 choices 110 pairs 6105 tests 5973100 peak 28
+row 90 face 268501028 choices 120 pairs 7260 tests 7087360 peak 26
+row 91 face 2228260 choices 97 pairs 4753 tests 4626580 peak 27
+row 92 face 268566564 choices 122 pairs 7503 tests 7315700 peak 26
+row 93 face 2162756 choices 55 pairs 1540 tests 1503320 peak 30
+row 94 face 2228292 choices 62 pairs 1953 tests 1897280 peak 27
+row 95 face 268566596 choices 91 pairs 4186 tests 4074840 peak 26
+row 96 face 268470276 choices 80 pairs 3240 tests 3169320 peak 29
+row 97 face 268503044 choices 119 pairs 7140 tests 6988380 peak 29
+row 98 face 268472324 choices 79 pairs 3160 tests 3087980 peak 25
+row 99 face 2166788 choices 70 pairs 2485 tests 2431380 peak 28
+row 100 face 268505092 choices 108 pairs 5886 tests 5749660 peak 26
+row 101 face 268570628 choices 107 pairs 5778 tests 5641860 peak 26
+row 102 face 2236420 choices 57 pairs 1653 tests 1596420 peak 25
+row 103 face 268574724 choices 83 pairs 3486 tests 3391780 peak 23
+row 104 face 285220868 choices 82 pairs 3403 tests 3295740 peak 23
+row 105 face 2097448 choices 75 pairs 2850 tests 2788100 peak 28
+row 106 face 268435752 choices 81 pairs 3321 tests 3252620 peak 29
+row 107 face 81960 choices 102 pairs 5253 tests 5147940 peak 30
+row 108 face 268468264 choices 123 pairs 7626 tests 7451920 peak 27
+row 109 face 2162728 choices 108 pairs 5886 tests 5765340 peak 29
+row 110 face 268501032 choices 134 pairs 9045 tests 8849400 peak 28
+row 111 face 2228264 choices 102 pairs 5253 tests 5137160 peak 28
+row 112 face 268566568 choices 142 pairs 10153 tests 9942100 peak 27
+row 113 face 10485800 choices 122 pairs 7503 tests 7339220 peak 29
+row 114 face 276824104 choices 114 pairs 6555 tests 6398420 peak 30
+row 115 face 2097480 choices 67 pairs 2278 tests 2230480 peak 28
+row 116 face 268435784 choices 72 pairs 2628 tests 2572500 peak 26
+row 117 face 81992 choices 92 pairs 4278 tests 4192440 peak 28
+row 118 face 268468296 choices 100 pairs 5050 tests 4929400 peak 25
+row 119 face 2162760 choices 84 pairs 3570 tests 3479000 peak 26
+row 120 face 268501064 choices 102 pairs 5253 tests 5116580 peak 25
+row 121 face 2228296 choices 82 pairs 3403 tests 3310440 peak 27
+row 122 face 268566600 choices 115 pairs 6670 tests 6494460 peak 26
+row 123 face 10485832 choices 104 pairs 5460 tests 5305720 peak 25
+row 124 face 276824136 choices 88 pairs 3916 tests 3793580 peak 26
+row 125 face 2228360 choices 73 pairs 2701 tests 2646000 peak 30
+row 126 face 2101512 choices 66 pairs 2211 tests 2165800 peak 29
+row 127 face 2105608 choices 65 pairs 2145 tests 2101120 peak 29
+row 128 face 268472328 choices 80 pairs 3240 tests 3156580 peak 27
+row 129 face 2166792 choices 80 pairs 3240 tests 3175200 peak 29
+row 130 face 268505096 choices 102 pairs 5253 tests 5135200 peak 28
+row 131 face 34363936776 choices 93 pairs 4371 tests 4267900 peak 25
+row 132 face 276828168 choices 92 pairs 4278 tests 4167940 peak 27
+row 133 face 268476424 choices 74 pairs 2775 tests 2708720 peak 27
+row 134 face 2170888 choices 75 pairs 2850 tests 2790060 peak 28
+row 135 face 268509192 choices 82 pairs 3403 tests 3311420 peak 25
+row 136 face 268574728 choices 85 pairs 3655 tests 3549560 peak 28
+row 137 face 276832264 choices 69 pairs 2415 tests 2340240 peak 27
+row 138 face 268730376 choices 100 pairs 5050 tests 4935280 peak 29
+row 139 face 268992520 choices 115 pairs 6670 tests 6515040 peak 27
+row 140 face 34364456968 choices 111 pairs 6216 tests 6043660 peak 26
+row 141 face 34368651272 choices 116 pairs 6786 tests 6597360 peak 23
+row 142 face 2097488 choices 66 pairs 2211 tests 2164820 peak 29
+row 143 face 268435792 choices 78 pairs 3081 tests 3017420 peak 26
+row 144 face 16976 choices 55 pairs 1540 tests 1509200 peak 30
+row 145 face 2097744 choices 80 pairs 3240 tests 3171280 peak 27
+row 146 face 268436048 choices 81 pairs 3321 tests 3248700 peak 28
+row 147 face 2162768 choices 93 pairs 4371 tests 4279660 peak 27
+row 148 face 268501072 choices 125 pairs 7875 tests 7691040 peak 25
+row 149 face 2228304 choices 86 pairs 3741 tests 3654420 peak 28
+row 150 face 268566608 choices 126 pairs 8001 tests 7818440 peak 27
+row 151 face 285212752 choices 91 pairs 4186 tests 4065040 peak 26
+row 152 face 2097808 choices 71 pairs 2556 tests 2504880 peak 29
+row 153 face 268436112 choices 72 pairs 2628 tests 2566620 peak 27
+row 154 face 2162832 choices 84 pairs 3570 tests 3494680 peak 29
+row 155 face 2228368 choices 71 pairs 2556 tests 2499000 peak 28
+row 156 face 268566672 choices 79 pairs 3160 tests 3073280 peak 26
+row 157 face 2228496 choices 74 pairs 2775 tests 2717540 peak 30
+row 158 face 268566800 choices 81 pairs 3321 tests 3231060 peak 28
+row 159 face 285212944 choices 70 pairs 2485 tests 2394140 peak 26
+row 160 face 268452368 choices 99 pairs 4950 tests 4833360 peak 29
+row 161 face 268509200 choices 91 pairs 4186 tests 4075820 peak 27
+row 162 face 268574736 choices 85 pairs 3655 tests 3563280 peak 30
+row 163 face 268582928 choices 111 pairs 6216 tests 6075020 peak 29
+row 164 face 268599312 choices 113 pairs 6441 tests 6298460 peak 31
+row 165 face 2097824 choices 72 pairs 2628 tests 2573480 peak 29
+row 166 face 2098336 choices 63 pairs 2016 tests 1973720 peak 28
+row 167 face 2162848 choices 86 pairs 3741 tests 3664220 peak 31
+row 168 face 268501152 choices 97 pairs 4753 tests 4639320 peak 29
+row 169 face 2098464 choices 63 pairs 2016 tests 1973720 peak 28
+row 170 face 2228512 choices 59 pairs 1770 tests 1721860 peak 28
+row 171 face 268566816 choices 91 pairs 4186 tests 4071900 peak 25
+row 172 face 285212960 choices 97 pairs 4753 tests 4611880 peak 24
+row 173 face 268452384 choices 105 pairs 5565 tests 5441940 peak 27
+row 174 face 285213216 choices 98 pairs 4851 tests 4701060 peak 27
+row 175 face 268452896 choices 107 pairs 5778 tests 5645780 peak 26
+row 176 face 268469280 choices 104 pairs 5460 tests 5334140 peak 27
+row 177 face 34363933728 choices 130 pairs 8515 tests 8325100 peak 25
+row 178 face 276825120 choices 120 pairs 7260 tests 7095200 peak 29
+row 179 face 268517408 choices 126 pairs 8001 tests 7825300 peak 29
+row 180 face 268599328 choices 126 pairs 8001 tests 7824320 peak 27
+row 181 face 268730400 choices 106 pairs 5671 tests 5536020 peak 26
+row 182 face 34364063776 choices 128 pairs 8256 tests 8067360 peak 26
+row 183 face 2098496 choices 60 pairs 1830 tests 1793400 peak 29
+row 184 face 2099520 choices 64 pairs 2080 tests 2038400 peak 26
+row 185 face 19008 choices 45 pairs 1035 tests 1014300 peak 30
+row 186 face 2099776 choices 64 pairs 2080 tests 2038400 peak 26
+row 187 face 268469312 choices 86 pairs 3741 tests 3660300 peak 25
+row 188 face 276825152 choices 87 pairs 3828 tests 3725960 peak 26
+row 189 face 268470336 choices 92 pairs 4278 tests 4186560 peak 25
+row 190 face 2164800 choices 46 pairs 1081 tests 1057420 peak 29
+row 191 face 268503104 choices 102 pairs 5253 tests 5132260 peak 27
+row 192 face 276826176 choices 95 pairs 4560 tests 4460960 peak 29
+row 193 face 268763200 choices 115 pairs 6670 tests 6525820 peak 26
+complete rows 194 pairs 761608 tests 743669080 PASS
+
+real	0m0.587s
+user	0m0.577s
+sys	0m0.001s
+Thu Dec 24 10:01:17 CST 2026
+exit=0

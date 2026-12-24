@@ -1,0 +1,121 @@
+module
+
+public import Mathlib
+
+@[expose] public section
+
+
+/- One bit per potential point. A slot contributes one ticket if it admits
+   a chart of either size, another if it admits a 33. Slots with no available
+   charts may be omitted. No correctness assumptions for the upstream
+   extraction of the masks occur in the finite calculation below. -/
+namespace Terminal111
+open Finset
+def hits : List ℕ → ℕ → ℕ
+  | [], _ => 0
+  | m::ms, n => (if m.testBit n then 1 else 0) + hits ms n
+
+def gate : List ℕ → ℕ → ℕ
+  | [], _ => 0
+  | m::ms, 0 => m ||| gate ms 0
+  | m::ms, k+1 => gate ms (k+1) ||| (m &&& gate ms k)
+
+theorem sound (L : List ℕ) (n k : ℕ) (ok : k < hits L n) :
+    (gate L k).testBit n = true := by
+  induction L generalizing k with
+  | nil => simp [hits] at ok
+  | cons m ms ih =>
+    rw [hits] at ok
+    cases k with
+    | zero =>
+      rw [gate,Nat.testBit_or,Bool.or_eq_true]
+      by_cases e : m.testBit n = true
+      · exact Or.inl e
+      · rw [ite_eq_right e] at ok
+        exact Or.inr (ih 0 (by omega))
+    | succ k =>
+      rw [gate,Nat.testBit_or,Bool.or_eq_true,Nat.testBit_and,Bool.and_eq_true]
+      by_cases e : m.testBit n = true
+      · rw [ite_eq_left e] at ok
+        exact Or.inr ⟨e,ih k (by omega)⟩
+      · rw [ite_eq_right e] at ok
+        exact Or.inl (ih (k+1) (by omega))
+
+def encode : List ℕ → ℕ
+  | [] => 0
+  | x::xs => 2^x ||| encode xs
+
+theorem listed (L : List ℕ) (n : ℕ) (yes : (encode L).testBit n = true) : n ∈ L := by
+  induction L with
+  | nil => simp [encode] at yes
+  | cons x xs ih =>
+    rw [encode,Nat.testBit_or,Bool.or_eq_true,Nat.testBit_two_pow] at yes
+    rcases yes with same | later
+    · exact List.mem_cons.mpr (Or.inl (of_decide_eq_true same).symm)
+    · exact List.mem_cons.mpr (Or.inr (ih later))
+
+structure Row where
+  a : List ℕ
+  b : List ℕ
+  c : List ℕ
+  d : List ℕ
+  ids : List ℕ
+
+def Row.live (p : Row) (n : ℕ) :=
+  5 ≤ hits p.a n ∧ 5 ≤ hits p.b n ∧ 5 ≤ hits p.c n ∧ 5 ≤ hits p.d n
+
+def Row.verify (p : Row) : Bool :=
+  ((gate p.a 4 &&& gate p.b 4 &&& gate p.c 4 &&& gate p.d 4) == encode p.ids)
+  && decide (p.ids.length ≤ 109)
+
+theorem result (p : Row) (pass : p.verify = true)
+    (S : Finset ℕ) (good : ∀ n ∈ S, p.live n) : S.card ≤ 109 := by
+  unfold Row.verify at pass
+  rw [Bool.and_eq_true,beq_iff_eq] at pass
+  have sub : S ⊆ p.ids.toFinset := by
+    intro n hn
+    obtain ⟨a,b,c,d⟩ := good n hn
+    apply List.mem_toFinset.mpr
+    apply listed
+    rw [← pass.1]
+    simp only [Nat.testBit_and, sound p.a n 4 a, sound p.b n 4 b,
+      sound p.c n 4 c, sound p.d n 4 d, Bool.and_true]
+  exact (card_le_card sub).trans ((List.toFinset_card_le p.ids).trans (of_decide_eq_true pass.2))
+
+-- INSERT DATA
+
+set_option maxRecDepth 4096 in
+set_option maxHeartbeats 2000000 in
+theorem checked : rows.length = 26 ∧ rows.all Row.verify = true := by
+  decide +kernel
+
+theorem terminal (p : Row) (hp : p ∈ rows) (S : Finset ℕ) (ok : ∀ n ∈ S, p.live n) :
+    S.card ≤ 109 :=
+  result p ((List.all_eq_true.mp checked.2) p hp) S ok
+
+def index (x : Fin 4 → Fin 7) : ℕ :=
+  343*(x 0).val + 49*(x 1).val + 7*(x 2).val + (x 3).val
+
+theorem faithful : Function.Injective index := by
+  intro x y eq
+  unfold index at eq
+  funext k
+  fin_cases k <;> apply Fin.ext <;> norm_num <;> omega
+
+theorem wordBound (p : Row) (hp : p ∈ rows) (S : Finset (Fin 4 → Fin 7))
+    (fits : ∀ x ∈ S, p.live (index x)) : S.card ≤ 109 := by
+  have g : ∀ n ∈ S.image index, p.live n := by
+    intro n hn
+    obtain ⟨x,hx,rfl⟩ := mem_image.mp hn
+    exact fits x hx
+  have u := terminal p hp _ g
+  rwa [card_image_of_injective S faithful] at u
+
+#print axioms sound
+#print axioms listed
+#print axioms result
+#print axioms checked
+#print axioms terminal
+#print axioms faithful
+#print axioms wordBound
+end Terminal111

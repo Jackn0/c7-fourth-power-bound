@@ -1,0 +1,85 @@
+module
+
+public import Mathlib
+
+@[expose] public section
+
+
+/- A small independent check. Coordinates and digit strings start at zero.
+   Triples and quadruples are base-seven integers, most significant digit
+   first, omitting the chosen coordinate in a projection. -/
+namespace Sample111
+
+structure Chart where
+  axis : ℕ
+  slot : ℕ
+  points : List ℕ
+
+-- TABLE
+
+def band (s i : ℕ) : Bool := i == s || i == (s+1)%7
+
+def diff (x y : ℕ) : Bool :=
+  let k := (x+7-y)%7
+  2 ≤ k && k ≤ 5
+
+def separated (x y : ℕ) : Bool :=
+  diff (x/49) (y/49) || diff (x/7%7) (y/7%7) || diff (x%7) (y%7)
+
+def allPairs (P : ℕ → ℕ → Bool) : List ℕ → Bool
+  | [] => true
+  | x::xs => xs.all (P x) && allPairs P xs
+
+def soundRow (r : Chart) : Bool :=
+  r.axis < 4 && r.slot < 7 && (r.points.length == 32 || r.points.length == 33) &&
+    r.points.all (· < 343) && allPairs separated r.points
+
+def forget (d x : ℕ) : ℕ := (x/(7*d))*d + x%d
+
+def face (r q : Chart) : ℕ :=
+  let axis := if q.axis < r.axis then q.axis else q.axis-1
+  let d := 7^(2-axis)
+  r.points.foldr (fun x acc =>
+    if band q.slot (x/d%7) then 2^(forget d x) ||| acc else acc) 0
+
+def pairwiseOK : List Chart → Bool
+  | [] => true
+  | r::rs => rs.all (fun q =>
+      if q.axis == r.axis then q.slot != r.slot else face r q == face q r) && pairwiseOK rs
+
+def weight (a : ℕ) : ℕ :=
+  entries.foldr (fun r w => if a == r.axis then w + (r.points.length - 31) else w) 0
+
+def permitted (x : ℕ) : Bool :=
+  entries.all fun r =>
+    let d := 7^(3-r.axis)
+    if band r.slot (x/d%7) then r.points.contains (forget d x) else true
+
+def layer (a : ℕ) : List ℕ :=
+  ((List.range 343).map fun x => 343*a+x).filter permitted
+
+def points : List ℕ := (List.range 7).flatMap layer
+
+def countConflicts : List ℕ → ℕ
+  | [] => 0
+  | x::xs =>
+    ((xs.filter fun y => !(diff (x/343) (y/343) || separated (x%343) (y%343))).length)
+    + countConflicts xs
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 3000000
+
+theorem abstractPasses : entries.length = 16 ∧ entries.all soundRow = true ∧
+    pairwiseOK entries = true ∧ (List.range 4).map weight = [5,5,5,5] := by
+  decide +kernel
+
+theorem permittedCount : points.length = 109 := by
+  decide +kernel
+
+theorem conflictCount : countConflicts points = 22 := by
+  decide +kernel
+
+#print axioms abstractPasses
+#print axioms permittedCount
+#print axioms conflictCount
+end Sample111

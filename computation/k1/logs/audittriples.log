@@ -1,0 +1,33 @@
+2026-12-24 09:40:31 1798076431
+9a6e15c9cf2320d3e0095dbc9d9c24d794e5c11e3d7d00c96f3f1e23b0362ead  triples_audit.cpp
+In file included from k1face.h:3,
+                 from k1basis.h:2,
+                 from k1index.h:2,
+                 from k1tri.h:2,
+                 from init.h:2,
+                 from triples_audit.cpp:3:
+flatpair3.cpp: In function ‘int firstpilot(int, char**)’:
+flatpair3.cpp:186:1: warning: control reaches end of non-void function [-Wreturn-type]
+  186 | }
+      | ^
+highest 138670 count 1016 types 364 cpu 0.059547
+mask input 1785441 total 1785441 representatives 64327 multiple 14259
+validated shifts 1785441 signed transforms 14283528 mask33 138670 wall 10.1485
+through 500000 probes 171500000 one 171251365 cpu 29.8434 wall 11.17
+through 1000000 probes 343000000 one 342512168 cpu 38.0357 wall 12.1946
+through 1500000 probes 514500000 one 513742726 cpu 46.043 wall 13.1951
+through 2000000 probes 686000000 one 684960277 cpu 54.1716 wall 14.2118
+through 2500000 probes 857500000 one 856129872 cpu 61.9074 wall 15.1786
+through 3000000 probes 1029000000 one 1027236105 cpu 69.6907 wall 16.1515
+through 3500000 probes 1200500000 one 1198419905 cpu 77.4588 wall 17.1227
+through 4000000 probes 1372000000 one 1369544042 cpu 85.3624 wall 18.1104
+through 4500000 probes 1543500000 one 1540756059 cpu 93.4264 wall 19.1185
+through 5000000 probes 1715000000 one 1711953315 cpu 101.522 wall 20.13
+through 5500000 probes 1886500000 one 1883067747 cpu 109.45 wall 21.1218
+through 6000000 probes 2058000000 one 2054221496 cpu 117.458 wall 22.1222
+through 6500000 probes 2229500000 one 2225376029 cpu 125.409 wall 23.1161
+through 7000000 probes 2401000000 one 2396488386 cpu 133.337 wall 24.1071
+through 7266200 probes 2492306600 one 2487532329 cpu 137.394 wall 24.6144
+audited 2492306600 2487532329 hashes 6751081040416762294 15504675933877825862 cpu 137.394 wall 24.6145
+2026-12-24 09:41:00 1798076460
+exit=0

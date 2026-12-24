@@ -1,0 +1,81 @@
+Cpus_allowed_list:	2-13
+final.h: 成功
+screen.h: 成功
+lowtable.h: 成功
+k0tri.h: 成功
+k0base.h: 成功
+k1index.h: 成功
+k1basis.h: 成功
+k1face.h: 成功
+flatpair3.cpp: 成功
+gauge6.cpp: 成功
+chain6.cpp: 成功
+triad.cpp: 成功
+priority.cpp: 成功
+triad.sh: 成功
+FrontPart.db: 成功
+d8b89da67fb3218abd38a3aa8902fd88cb9a750c85c4f1aabeeb4ef3a96f0442  ../../../gpu1/all32.bin
+cbd255fe98d87d3190c15dd8dc28ee09558f9bf6de2553c988d9dc81be48471a  catalog33.txt
+579abe40e607aec6b7d8b962589ca8e1fb2392461481537b50bd641abb6e0324  k1.index
+2026年 12月 24日 星期四 10:43:10 CST
+1498cfdaeecfeeb8fcf83d35e49e6085c7368df9ec98a0646b4c7fe57162c8e6  gauge6.cpp
+9f13c280372d5db67e06082465ad98c5e3a25519b35511f323d1880ae84a2a7e  chain6.cpp
+93687ee1ab6a0ceb1936727548e311e5cca6e906aa72f06eaf90712dc5e24559  priority.cpp
+61057d65acb3bbf28f455a9aa1b1706f889f365418b1cab7a3bc7862077a9e21  triad.cpp
+3694b3a6d123c8e1d2cce255d83eb975f0b560f004c271273806e5a6ee46aabf  FrontPart.db
+In file included from k1face.h:3,
+                 from k1basis.h:2,
+                 from k1index.h:2,
+                 from k0base.h:2,
+                 from k0tri.h:2,
+                 from lowtable.h:2,
+                 from screen.h:2,
+                 from final.h:2,
+                 from triad.cpp:3:
+flatpair3.cpp: In function ‘int firstpilot(int, char**)’:
+flatpair3.cpp:186:1: warning: control reaches end of non-void function [-Wreturn-type]
+  186 | }
+      | ^
+highest 138670 count 1016 types 364 cpu 0.063922
+mask input 1785441 total 1785441 representatives 64327 multiple 14259
+pairs 7 122
+pairs 8 20293
+pairs 9 1188717
+pairs 10 23730987
+keys 2926977 count 826469040 peak 1317390 sec 8.12137
+done 1016 entries 149352 s 8.38873
+extra keys 24105 raw 149352 oriented 150542 moved 272545485
+cache keys 2926977 packed 288774028 peak 3200 probes 4773576 cpu 720.946
+shard FrontPart.db cases 33600 tall 2229726 opp 7261121524 secondary 294830837119 survive 135 store 20225 left 82 prep 50010659475 peak 2213 sec 12250.5
+total cases 33600 tall 2229726 opp 7261121524 secondary 294830837119 survive 135 store 20225 left 82 prep 50010659475 peak 2213 sec 12250.5
+
+real	17m28.174s
+user	204m2.393s
+sys	0m10.039s
+ 192 FrontOutput0.db
+ 168 FrontOutput10.db
+ 168 FrontOutput11.db
+ 240 FrontOutput1.db
+ 240 FrontOutput2.db
+ 264 FrontOutput3.db
+ 336 FrontOutput4.db
+ 384 FrontOutput5.db
+ 240 FrontOutput6.db
+ 216 FrontOutput7.db
+ 504 FrontOutput8.db
+ 288 FrontOutput9.db
+3240 总计
+a9679ea4827cb88be356b243dde2e5c9df3cec726bb764cf8f37216f90bc3603  FrontOutput0.db
+ef63f72da302cd834f0351a15a3b00168f5c47339e52b18c590bfbbe859d5cb1  FrontOutput10.db
+eb7beb9b93236c372f8390a4e6f7ff80dbab909d17f2ef92159cc48ece1b2cfa  FrontOutput11.db
+766c25f2aa826274d880e08544d146aa97a04fcc2af6a9d48633e9795a170d2c  FrontOutput1.db
+a43a01cb9413a646bc9c1838a855b9a188805686f249339ce1466adab916cc35  FrontOutput2.db
+f98e87ae2cf0429f069afc74825315825cb7b704971c292373941364a2fc67e5  FrontOutput3.db
+2f446c2c46a083a0de8e040869c1332669445e768662b292a36e43dfbda74445  FrontOutput4.db
+cd205a688cfc9529c51a1292a97444daf7865cc384f2f230f29a32023104c893  FrontOutput5.db
+d34dd21a54dfdfbe61ae29e368a529b443ad0b2ebed494f12dd822dc820c9df7  FrontOutput6.db
+043a8834649339c50768746f627fcadd07c62972a73d2241c2adc4529ccdc23c  FrontOutput7.db
+7cf5046f9b7764875b243b2c465fcaa06477f04b03f81acd99a5e2024f4b0899  FrontOutput8.db
+bb1a72c86c4a745c814f17b7513790d852abe6e48837d871e24f05018b6af635  FrontOutput9.db
+2026年 12月 24日 星期四 11:00:44 CST
+exit=0

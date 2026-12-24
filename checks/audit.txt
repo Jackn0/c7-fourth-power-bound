@@ -1,0 +1,26 @@
+Build transcript matches all sources and 103 axiom reports. Inventory is a hypothesis.
+108 distinct words, all 5778 pairs checked.
+32 shapes 76 physical profiles 924 labelled sets 119617597736 matched 76
+widened replay: 101 counts matched, including orbit factors and labelled masses
+key-by-key readback was performed inside recheck.cpp during CUDA replay
+PASS
+input freePairs.bin count 37 candidates 24341896 rounds 38 comparisons 0 terminal 0 37 0 remain 0
+PASS. No layer or union tests in the all-groups replay.
+Single full axis: 3048 tasks, 1427796419 initial pairs, 3682991 survivors, 19 second pivots, 0 unresolved.
+Archived counts only. Excludes the stride-199 control.
+Tiered rows by size [(7, 122), (8, 20293), (9, 1188717), (10, 23730987)] total 24940119 after first gate 18663837 remaining 57181 visits 1333783840253
+PASS. This checks input, coverage accounting and residual addresses, not search decisions.
+Third-axis counts and 349 single-stream vs split domains match.
+A 33 0 0 0 32 32 32
+B 33 0 0 0 32 32 32
+C 32 0 0 32 32 33 0
+D 0 32 0 33 32 32 0
+matched 96 admissible positions 109 conflicts 22 first ((2, 2, 1, 1), (2, 2, 2, 0))
+PASS. These are 16 abstract charts, not an independent set of 109 words.
+tested 26 abstract 26 remaining histogram [(107, 14), (109, 12)]
+Pointwise capacity verified. Only the exported terminal banks were checked here.
+TermData.json 258328 8318bc54550f93a4cfb97f481c07933211f75103a76528ee3ec9cb5a12fa09a3 336 different point masks
+Reconstructed Sample.lean and Terminal.lean from the tables byte for byte.
+checked 349 physical charts 1270544 sweeps 761 eliminated 323 remaining 26
+PASS
+PASS. CPU cross-checks only. Upstream enumerations require a separate replay.
